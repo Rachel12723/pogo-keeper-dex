@@ -2,6 +2,12 @@
 
 What each `refresh.py` run changed in the pvpoke sources, newest first.
 
+## 2026-11-16
+
+### Gamemaster (moves / species)
+- New moves: MOONBLAST_PLUS, SOAK
+- New species/forms: clefable_mega
+
 ## 2026-11-02
 
 ### Gamemaster (moves / species)
