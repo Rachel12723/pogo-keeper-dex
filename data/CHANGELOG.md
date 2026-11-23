@@ -2,6 +2,29 @@
 
 What each `refresh.py` run changed in the pvpoke sources, newest first.
 
+## 2026-11-23
+
+### Gamemaster (moves / species)
+- Species magnezone: charged +['MAGNET_BOMB'] -[]
+- Species magnezone_shadow: charged +['MAGNET_BOMB'] -[]
+- Species kingambit: charged +['KOWTOW_CLEAVE'] -[]
+
+### Great League (CP 1500)
+- Top 30 in: dunsparce, electrode_hisuian; out: snorlax, mantine
+- Pool added: goodra_hisuian, sliggoo_hisuian; removed: -
+- Biggest top-50 movers: dunsparce #102->#20, snorlax #24->#105, snorlax_shadow #46->#61, mantine #28->#35, malamar #45->#38, araquanid_shadow #34->#41, lapras #37->#43, fearow #22->#27
+
+### Ultra League (CP 2500)
+- Top 10: tinkaton, corviknight, snorlax_shadow, corviknight_shadow, zygarde_complete, virizion, mimikyu, florges, empoleon, moltres_galarian  ->  tinkaton, corviknight, snorlax_shadow, corviknight_shadow, zygarde_complete, virizion, mimikyu, florges, moltres_galarian, empoleon
+- Top 30 in: ninetales_alolan_shadow; out: registeel
+- Pool added: goodra_hisuian, sliggoo_hisuian; removed: -
+- Biggest top-50 movers: primarina #48->#55
+
+### Master League (CP 10000)
+- Top 10: palkia_origin, zacian_crowned_sword, zygarde_complete, metagross, kyurem_white, reshiram, xerneas, kyogre, dialga_origin, eternatus  ->  palkia_origin, zacian_crowned_sword, kyurem_white, metagross, kyogre, dialga_origin, zygarde_complete, reshiram, reshiram_shadow, lugia
+- Pool added: goodra_hisuian; removed: -
+- Biggest top-50 movers: ho_oh_shadow #56->#42, xerneas #7->#16, solgaleo #42->#35, primarina #45->#38, palkia #34->#41, keldeo_resolute #30->#23, eternatus #10->#17, ho_oh #25->#19
+
 ## 2026-11-16
 
 ### Gamemaster (moves / species)
