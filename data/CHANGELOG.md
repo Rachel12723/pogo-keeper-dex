@@ -2,6 +2,11 @@
 
 What each `refresh.py` run changed in the pvpoke sources, newest first.
 
+## 2026-11-30
+
+### Gamemaster (moves / species)
+- Species clefable_mega: types ['fairy', 'none']->['fairy', 'flying']
+
 ## 2026-11-23
 
 ### Gamemaster (moves / species)

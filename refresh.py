@@ -214,6 +214,8 @@ def diff_gamemaster(old, new):
     for k, m in sn.items():
         if k in so:
             d = []
+            if so[k].get("types") != m.get("types"):
+                d.append(f"types {so[k].get('types')}->{m.get('types')}")
             if so[k].get("baseStats") != m.get("baseStats"):
                 d.append(f"stats {so[k].get('baseStats')}->{m.get('baseStats')}")
             for f, label in (("fastMoves", "fast"), ("chargedMoves", "charged")):
