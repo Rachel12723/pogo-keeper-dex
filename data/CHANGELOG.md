@@ -2,6 +2,90 @@
 
 What each `refresh.py` run changed in the pvpoke sources, newest first.
 
+## 2026-12-07
+
+### Gamemaster (moves / species)
+- New moves: CHILLING_WATER_PLUS
+- Move BLEAKWIND_STORM: power 60->70
+- Move BRUTAL_SWING: power 55->60
+- Move CROSS_CHOP: power 55->60
+- Move DIG: energy 50->45
+- Move HEAT_WAVE: power 75->85
+- Move MUD_BOMB: power 65->75; energy 45->50
+- Move PSYSTRIKE: energy 45->50
+- Move ROCK_SLIDE: power 75->70; energy 45->40
+- Move ROCK_THROW: energyGain 5->4
+- Move SANDSEAR_STORM: power 60->70
+- Move SYNCHRONOISE: power 80->65; energy 50->35
+- Move TRIPLE_AXEL: energy 45->40
+- Move WILDBOLT_STORM: power 60->70
+- Species wartortle: fast +['WATERFALL'] -[]
+- Species wartortle_shadow: fast +['WATERFALL'] -[]
+- Species clefable: charged +['MYSTICAL_FIRE'] -[]
+- Species clefable_mega: charged +['MYSTICAL_FIRE'] -[]
+- Species graveler_alolan: charged +['EARTH_POWER', 'ROCK_SLIDE'] -[]
+- Species graveler_alolan_shadow: charged +['EARTH_POWER', 'ROCK_SLIDE'] -[]
+- Species golem_alolan: charged +['BRICK_BREAK', 'ROCK_SLIDE'] -[]
+- Species golem_alolan_shadow: charged +['BRICK_BREAK', 'ROCK_SLIDE'] -[]
+- Species starmie: charged +['TRIPLE_AXEL'] -[]
+- Species starmie_mega: charged +['TRIPLE_AXEL'] -[]
+- Species starmie_shadow: charged +['TRIPLE_AXEL'] -[]
+- Species electabuzz: fast +['KARATE_CHOP'] -[]; charged +['CROSS_CHOP', 'WILD_CHARGE'] -[]
+- Species electabuzz_shadow: fast +['KARATE_CHOP'] -[]; charged +['CROSS_CHOP', 'WILD_CHARGE'] -[]
+- Species omastar: charged +['SCALD'] -[]
+- Species omastar_shadow: charged +['SCALD'] -[]
+- Species flaaffy: fast +['THUNDER_SHOCK'] -[]
+- Species flaaffy_shadow: fast +['THUNDER_SHOCK'] -[]
+- Species sudowoodo: fast +['LOW_KICK'] -[]
+- Species sudowoodo_shadow: fast +['LOW_KICK'] -[]
+- Species hariyama: charged +['CHILLING_WATER'] -[]
+- Species hariyama_shadow: charged +['CHILLING_WATER'] -[]
+- Species armaldo: charged +['ROCK_SLIDE'] -[]
+- Species armaldo_shadow: charged +['ROCK_SLIDE'] -[]
+- Species regirock: charged +['METEOR_BEAM'] -[]
+- Species regirock_shadow: charged +['METEOR_BEAM'] -[]
+- Species regice: charged +['ICE_BEAM'] -[]
+- Species regice_shadow: charged +['ICE_BEAM'] -[]
+- Species staraptor: charged +['BLAZE_KICK'] -[]
+- Species staraptor_mega: charged +['BLAZE_KICK'] -[]
+- Species staraptor_shadow: charged +['BLAZE_KICK'] -[]
+- Species abomasnow: charged +['CHILLING_WATER'] -[]
+- Species abomasnow_mega: charged +['CHILLING_WATER'] -[]
+- Species abomasnow_shadow: charged +['CHILLING_WATER'] -[]
+- Species carracosta: fast +['LOW_KICK'] -[]; charged +['ROCK_SLIDE'] -[]
+- Species carracosta_shadow: fast +['LOW_KICK'] -[]; charged +['ROCK_SLIDE'] -[]
+- Species eelektrik: fast +['VOLT_SWITCH'] -[]; charged +['AQUA_TAIL', 'LUNGE'] -[]
+- Species eelektross: charged +['LUNGE', 'PSYCHIC_FANGS'] -[]
+- Species beartic: charged +['BRICK_BREAK'] -[]
+- Species litleo: charged +['SWIFT'] -[]
+- Species pyroar: charged +['SWIFT'] -[]
+- Species tyrunt: charged +['PSYCHIC_FANGS'] -[]
+- Species tyrunt_shadow: charged +['PSYCHIC_FANGS'] -[]
+- Species avalugg: charged +['CHILLING_WATER'] -[]
+- Species palossand: charged +['CHILLING_WATER'] -[]
+- Species palossand_shadow: charged +['CHILLING_WATER'] -[]
+- Species pyukumuku: fast +['SOAK'] -[]
+- Species drampa: charged +['HEAT_WAVE'] -[]
+- Species boltund: fast +['VOLT_SWITCH'] -[]; charged +['DIG', 'PSYCHIC_FANGS'] -[]
+- Species garganacl: charged +['DYNAMIC_PUNCH'] -[]
+- Species flamigo: charged +['TRIPLE_AXEL'] -[]
+
+### Great League (CP 1500)
+- Top 10: melmetal, altaria, ninetales_shadow, mimikyu, cramorant, tinkaton, altaria_shadow, corviknight, corsola_galarian, florges  ->  melmetal, mimikyu, clefable, cramorant, ninetales_shadow, altaria, florges, corsola_galarian, quagsire, quagsire_shadow
+- Top 30 in: clefable, stunfisk_galarian, vigoroth_shadow, marowak_shadow, toxapex, lopunny, guzzlord; out: ninetales, thievul, araquanid, annihilape, fearow, azumarill, electrode_hisuian
+- Pool added: pyukumuku; removed: -
+- Biggest top-50 movers: lopunny #182->#28, machamp_shadow #172->#39, carbink #32->#134, toxapex #128->#27, clefable #90->#3, stunfisk_galarian #89->#13, marowak_shadow #79->#21, thievul #18->#49
+
+### Ultra League (CP 2500)
+- Top 10: tinkaton, corviknight, snorlax_shadow, corviknight_shadow, zygarde_complete, virizion, mimikyu, florges, moltres_galarian, empoleon  ->  tinkaton, corviknight, clefable, zygarde_complete, corviknight_shadow, florges, virizion, feraligatr_shadow, mimikyu, muk_alolan
+- Top 30 in: clefable, muk_alolan, seismitoad, ampharos, ampharos_shadow, greninja_shadow; out: lapras_shadow, dusknoir_shadow, dondozo, giratina_altered_shadow, regidrago, ninetales_alolan_shadow
+- Biggest top-50 movers: greninja #244->#46, typhlosion #209->#33, typhlosion_shadow #210->#42, greninja_shadow #125->#26, hydreigon_shadow #97->#36, seismitoad #65->#14, clefable #36->#3, ampharos_shadow #53->#23
+
+### Master League (CP 10000)
+- Top 10: palkia_origin, zacian_crowned_sword, kyurem_white, metagross, kyogre, dialga_origin, zygarde_complete, reshiram, reshiram_shadow, lugia  ->  palkia_origin, zacian_crowned_sword, kyurem_white, metagross, kyogre, zygarde_complete, dialga_origin, reshiram, reshiram_shadow, kyurem_black
+- Top 30 in: landorus_therian; out: melmetal
+- Biggest top-50 movers: mewtwo_shadow #50->#124, enamorus_therian #57->#39, landorus_therian #37->#21, florges #45->#33, hydreigon_shadow #58->#47, rillaboom #40->#45, latios #46->#51
+
 ## 2026-11-30
 
 ### Gamemaster (moves / species)

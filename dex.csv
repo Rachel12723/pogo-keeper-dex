@@ -1,19 +1,19 @@
 Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 1,Bulbasaur,Max PvE,"PvE: Mega Venusaur — Grass #3, #3, #3 | Max: Gigantamax Venusaur — Grass Max #2 (S)",Bulbasaur #1 · Ivysaur #2 · Venusaur #3,2
-4,Charmander,Max PvE UL,"UL: Charizard #96 | PvE: Mega Y Charizard — Fire #3, #3, #3 | PvE: Mega Y Charizard — Flying #9, #6, #6 | PvE: Mega X Charizard — Dragon #10, #6, #4 | Max: Gigantamax Charizard — Fire Max #2 (S) | Max: Dynamax Charizard — Flying Max #3 (S)",Charmander #4 · Charmeleon #5 · Charizard #6,6
-7,Squirtle,GL Max PvE UL,"GL: Blastoise #55 | UL: Blastoise #35 | UL: Shadow Blastoise #90 | PvE: Mega Blastoise — Water #5, #4, #4 | Max: Gigantamax Blastoise — Water Max #7 (C)",Squirtle #7 · Wartortle #8 · Blastoise #9,5
+4,Charmander,Max PvE,"PvE: Mega Y Charizard — Fire #3, #3, #3 | PvE: Mega Y Charizard — Flying #9, #6, #6 | PvE: Mega X Charizard — Dragon #10, #6, #4 | Max: Gigantamax Charizard — Fire Max #2 (S) | Max: Dynamax Charizard — Flying Max #3 (S)",Charmander #4 · Charmeleon #5 · Charizard #6,5
+7,Squirtle,GL Max PvE UL,"GL: Blastoise #64 | UL: Blastoise #60 | PvE: Mega Blastoise — Water #5, #4, #4 | Max: Gigantamax Blastoise — Water Max #7 (C)",Squirtle #7 · Wartortle #8 · Blastoise #9,4
 10,Caterpie,Max,Max: Gigantamax Butterfree — Bug Max #2 (SS),Caterpie #10 · Metapod #11 · Butterfree #12,1
 13,Weedle,PvE,"PvE: Mega Beedrill — Bug #3, #3, #3 | PvE: Mega Beedrill — Poison #4, #3, #3",Weedle #13 · Kakuna #14 · Beedrill #15,2
 16,Pidgey,PvE,"PvE: Mega Pidgeot — Flying #8, #5, #5",Pidgey #16 · Pidgeotto #17 · Pidgeot #18,1
 19,Rattata,Collection only,,Rattata #19 · Rattata (Alolan) #19 · Raticate #20 · Raticate (Alolan) #20,
-21,Spearow,GL,GL: Fearow #27,Spearow #21 · Fearow #22,1
+21,Spearow,GL,GL: Fearow #32,Spearow #21 · Fearow #22,1
 23,Ekans,Collection only,,Ekans #23 · Arbok #24,
 25,Pikachu,PvE,"PvE: Mega Y Raichu — Electric #2, #2, #2 | PvE: Mega Y Raichu — Fairy #20, #8, #6",Pikachu #25 · Raichu #26 · Raichu (Alolan) #26 · Pichu #172,2
 27,Sandshrew,Collection only,,Sandshrew #27 · Sandshrew (Alolan) #27 · Sandslash #28 · Sandslash (Alolan) #28,
 29,Nidoran Female,Collection only,,Nidoran Female #29 · Nidorina #30 · Nidoqueen #31,
 32,Nidoran Male,Collection only,,Nidoran Male #32 · Nidorino #33 · Nidoking #34,
-35,Clefairy,GL UL,GL: Clefable #90 | UL: Clefable #36,Clefairy #35 · Clefable #36 · Cleffa #173,2
-37,Vulpix,GL LC UL,LC: Vulpix #41 | GL: Shadow Ninetales #3 | GL: Ninetales #14 | GL: Ninetales (Alolan) #66 | GL: Shadow Ninetales (Alolan) #73 | UL: Ninetales (Alolan) #24 | UL: Shadow Ninetales (Alolan) #30 | UL: Ninetales #38 | UL: Shadow Ninetales #71,Vulpix #37 · Vulpix (Alolan) #37 · Ninetales #38 · Ninetales (Alolan) #38,9
+35,Clefairy,GL UL,GL: Clefable #3 | UL: Clefable #3,Clefairy #35 · Clefable #36 · Cleffa #173,2
+37,Vulpix,GL LC UL,LC: Vulpix #41 | GL: Shadow Ninetales #5 | GL: Ninetales #33 | GL: Ninetales (Alolan) #77 | GL: Shadow Ninetales (Alolan) #78 | UL: Ninetales (Alolan) #28 | UL: Shadow Ninetales (Alolan) #37 | UL: Ninetales #47 | UL: Shadow Ninetales #64,Vulpix #37 · Vulpix (Alolan) #37 · Ninetales #38 · Ninetales (Alolan) #38,9
 39,Jigglypuff,Collection only,,Jigglypuff #39 · Wigglytuff #40 · Igglybuff #174,
 41,Zubat,Collection only,,Zubat #41 · Golbat #42 · Crobat #169,
 43,Oddish,LC,LC: Shadow Oddish #31 | LC: Oddish #44,Oddish #43 · Gloom #44 · Vileplume #45 · Bellossom #182,2
@@ -22,13 +22,13 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 50,Diglett,Collection only,,Diglett #50 · Diglett (Alolan) #50 · Dugtrio #51 · Dugtrio (Alolan) #51,
 52,Meowth,Collection only,,Meowth #52 · Meowth (Alolan) #52 · Meowth (Galarian) #52 · Persian #53 · Persian (Alolan) #53 · Perrserker #863,
 54,Psyduck,Collection only,,Psyduck #54 · Golduck #55,
-56,Mankey,GL UL,GL: Annihilape #23 | GL: Shadow Annihilape #31 | UL: Annihilape #56 | UL: Shadow Annihilape #73,Mankey #56 · Primeape #57 · Annihilape #979,4
+56,Mankey,GL UL,GL: Shadow Annihilape #34 | GL: Annihilape #50 | UL: Annihilape #56 | UL: Shadow Annihilape #84,Mankey #56 · Primeape #57 · Annihilape #979,4
 58,Growlithe,Collection only,,Growlithe #58 · Growlithe (Hisuian) #58 · Arcanine #59 · Arcanine (Hisuian) #59,
 60,Poliwag,UL,UL: Shadow Politoed #92,Poliwag #60 · Poliwhirl #61 · Poliwrath #62 · Politoed #186,1
 63,Abra,Max PvE,"PvE: Mega Alakazam — Psychic #3, #1, #1 | PvE: Mega Alakazam — Fairy #6, #4, #3 | PvE: Mega Alakazam — Ghost #10, #4, #3 | Max: Dynamax Alakazam — Psychic Max #1 (SS) | Max: Dynamax Alakazam — Fighting Max #7 (A)",Abra #63 · Kadabra #64 · Alakazam #65,5
-66,Machop,Max,Max: Gigantamax Machamp — Fighting Max #1 (SS),Machop #66 · Machoke #67 · Machamp #68,1
+66,Machop,GL Max,GL: Shadow Machamp #39 | GL: Machamp #82 | Max: Gigantamax Machamp — Fighting Max #1 (SS),Machop #66 · Machoke #67 · Machamp #68,3
 69,Bellsprout,PvE,"PvE: Mega Victreebel — Poison #1, #1, #1 | PvE: Mega Victreebel — Grass #11, #8, #5",Bellsprout #69 · Weepinbell #70 · Victreebel #71,2
-72,Tentacool,LC UL,LC: Tentacool #20 | LC: Shadow Tentacool #25 | UL: Tentacruel #83 | UL: Shadow Tentacruel #94,Tentacool #72 · Tentacruel #73,4
+72,Tentacool,LC,LC: Tentacool #20 | LC: Shadow Tentacool #25,Tentacool #72 · Tentacruel #73,2
 74,Geodude,Collection only,,Geodude #74 · Geodude (Alolan) #74 · Graveler #75 · Graveler (Alolan) #75 · Golem #76 · Golem (Alolan) #76,
 77,Ponyta,Collection only,,Ponyta #77 · Ponyta (Galarian) #77 · Rapidash #78 · Rapidash (Galarian) #78,
 79,Slowpoke,LC,LC: Shadow Slowpoke #37 | LC: Slowpoke #47,Slowpoke #79 · Slowpoke (Galarian) #79 · Slowbro #80 · Slowbro (Galarian) #80 · Slowking #199 · Slowking (Galarian) #199,2
@@ -36,26 +36,26 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 83,Farfetch'd,Collection only,,Farfetch'd #83,
 83,Farfetch'd,Collection only,,Farfetch'd (Galarian) #83 · Sirfetch'd #865,
 84,Doduo,Collection only,,Doduo #84 · Dodrio #85,
-86,Seel,GL LC,LC: Seel #27 | GL: Dewgong #69,Seel #86 · Dewgong #87,2
-88,Grimer,UL,UL: Muk (Alolan) #37 | UL: Shadow Muk (Alolan) #69,Grimer #88 · Grimer (Alolan) #88 · Muk #89 · Muk (Alolan) #89,2
+86,Seel,GL LC,LC: Seel #27 | GL: Dewgong #86,Seel #86 · Dewgong #87,2
+88,Grimer,GL UL,GL: Muk (Alolan) #85 | GL: Shadow Muk (Alolan) #97 | UL: Muk (Alolan) #10 | UL: Shadow Muk (Alolan) #40,Grimer #88 · Grimer (Alolan) #88 · Muk #89 · Muk (Alolan) #89,4
 90,Shellder,Collection only,,Shellder #90 · Cloyster #91,
 92,Gastly,Max PvE,"PvE: Mega Gengar — Ghost #1, #1, #1 | PvE: Mega Gengar — Poison #2, #2, #2 | PvE: Mega Gengar — Dark #4, #4, #4 | PvE: Shadow Gengar — Poison #8, #5 | PvE: Mega Gengar — Psychic #23, #7, #6 | Max: Gigantamax Gengar — Ghost Max #1 (SS) | Max: Dynamax Gengar — Dark Max #5 (A)",Gastly #92 · Haunter #93 · Gengar #94,7
-95,Onix,GL UL,GL: Shadow Steelix #88 | UL: Steelix #45 | UL: Shadow Steelix #47,Onix #95 · Steelix #208,3
+95,Onix,UL,UL: Steelix #57 | UL: Shadow Steelix #59,Onix #95 · Steelix #208,2
 96,Drowzee,Collection only,,Drowzee #96 · Hypno #97,
 98,Krabby,Max,Max: Gigantamax Kingler — Water Max #2 (S) | Max: Dynamax Kingler — Ground Max #5 (A),Krabby #98 · Kingler #99,2
-100,Voltorb,GL,GL: Electrode (Hisuian) #30,Voltorb #100 · Voltorb (Hisuian) #100 · Electrode #101 · Electrode (Hisuian) #101,1
+100,Voltorb,GL,GL: Electrode (Hisuian) #38,Voltorb #100 · Voltorb (Hisuian) #100 · Electrode #101 · Electrode (Hisuian) #101,1
 102,Exeggcute,Collection only,,Exeggcute #102 · Exeggutor #103 · Exeggutor (Alolan) #103,
-104,Cubone,GL,GL: Marowak #24 | GL: Shadow Marowak #79,Cubone #104 · Marowak #105 · Marowak (Alolan) #105,2
+104,Cubone,GL,GL: Marowak #16 | GL: Shadow Marowak #21,Cubone #104 · Marowak #105 · Marowak (Alolan) #105,2
 106,Hitmonlee,Max,Max: Dynamax Hitmonlee — Fighting Max #6 (A),Hitmonlee #106 · Hitmonchan #107 · Tyrogue #236 · Hitmontop #237,1
 108,Lickitung,Collection only,,Lickitung #108 · Lickilicky #463,
-109,Koffing,Collection only,,Koffing #109 · Weezing #110 · Weezing (Galarian) #110,
-111,Rhyhorn,ML Max PvE,"ML: Rhyperior #59 | ML: Shadow Rhyperior #62 | PvE: Shadow Rhyperior — Rock #3, #2 | PvE: Shadow Rhyperior — Ground #9, #5 | PvE: Rhyperior — Rock #9, #8, #3 | PvE: Rhyperior — Ground #19, #11, #5 | Max: Dynamax Rhyperior — Rock Max #1 (SS) | Max: Dynamax Rhyperior — Ground Max #2 (SS)",Rhyhorn #111 · Rhydon #112 · Rhyperior #464,8
+109,Koffing,UL,UL: Weezing (Galarian) #55 | UL: Shadow Weezing (Galarian) #69,Koffing #109 · Weezing #110 · Weezing (Galarian) #110,2
+111,Rhyhorn,ML Max PvE,"ML: Rhyperior #60 | ML: Shadow Rhyperior #66 | PvE: Shadow Rhyperior — Rock #3, #2 | PvE: Shadow Rhyperior — Ground #9, #5 | PvE: Rhyperior — Rock #9, #8, #3 | PvE: Rhyperior — Ground #19, #11, #5 | Max: Dynamax Rhyperior — Rock Max #1 (SS) | Max: Dynamax Rhyperior — Ground Max #2 (SS)",Rhyhorn #111 · Rhydon #112 · Rhyperior #464,8
 113,Chansey,Collection only,,Chansey #113 · Blissey #242 · Happiny #440,
 114,Tangela,PvE,"PvE: Shadow Tangrowth — Grass #9, #6",Tangela #114 · Tangrowth #465,1
 115,Kangaskhan,Collection only,,Kangaskhan #115,
-116,Horsea,GL UL,GL: Kingdra #51 | GL: Shadow Kingdra #58 | UL: Kingdra #62 | UL: Shadow Kingdra #67,Horsea #116 · Seadra #117 · Kingdra #230,4
-118,Goldeen,UL,UL: Seaking #48,Goldeen #118 · Seaking #119,1
-120,Staryu,PvE,"PvE: Mega Starmie — Water #4, #3, #3 | PvE: Mega Starmie — Normal #8, #3, #3",Staryu #120 · Starmie #121,2
+116,Horsea,GL UL,GL: Kingdra #59 | GL: Shadow Kingdra #60 | UL: Kingdra #76 | UL: Shadow Kingdra #80,Horsea #116 · Seadra #117 · Kingdra #230,4
+118,Goldeen,UL,UL: Seaking #66,Goldeen #118 · Seaking #119,1
+120,Staryu,PvE UL,"UL: Shadow Starmie #98 | PvE: Mega Starmie — Water #4, #3, #3 | PvE: Mega Starmie — Normal #8, #3, #3",Staryu #120 · Starmie #121,3
 122,Mr. Mime,Collection only,,Mr. Mime #122 · Mr. Mime (Galarian) #122 · Mime (Jr) #439 · Mr. Rime #866,
 123,Scyther,PvE,"PvE: Mega Scizor — Bug #2, #2, #2",Scyther #123 · Scizor #212 · Kleavor #900,1
 124,Jynx,Collection only,,Jynx #124 · Smoochum #238,
@@ -66,81 +66,81 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 128,Tauros,Collection only,,Tauros (Aqua) #128,
 128,Tauros,Collection only,,Tauros (Blaze) #128,
 128,Tauros,Collection only,,Tauros (Combat) #128,
-129,Magikarp,ML Max PvE UL,"UL: Shadow Gyarados #66 | UL: Gyarados #78 | ML: Shadow Gyarados #31 | ML: Gyarados #56 | PvE: Mega Gyarados — Dark #1, #1, #1 | PvE: Mega Gyarados — Water #7, #5, #5 | PvE: Mega Gyarados — Dragon #18, #9, #6 | Max: Dynamax Gyarados — Water Max #6 (B)",Magikarp #129 · Gyarados #130,8
-131,Lapras,GL Max UL,GL: Lapras #43 | GL: Shadow Lapras #63 | UL: Lapras #21 | UL: Shadow Lapras #23 | Max: Gigantamax Lapras — Ice Max #3 (A),Lapras #131,5
-133,Eevee,GL Max UL,GL: Umbreon #25 | UL: Sylveon #100 | Max: Dynamax Glaceon — Ice Max #2 (S) | Max: Dynamax Sylveon — Fairy Max #3 (S) | Max: Dynamax Espeon — Psychic Max #4 (SS) | Max: Dynamax Jolteon — Electric Max #5 (B) | Max: Dynamax Flareon — Fire Max #5 (B) | Max: Dynamax Leafeon — Grass Max #5 (B),Eevee #133 · Vaporeon #134 · Jolteon #135 · Flareon #136 · Espeon #196 · Umbreon #197 · Leafeon #470 · Glaceon #471 · Sylveon #700,8
+129,Magikarp,ML Max PvE UL,"UL: Gyarados #94 | UL: Shadow Gyarados #96 | ML: Shadow Gyarados #31 | ML: Gyarados #57 | PvE: Mega Gyarados — Dark #1, #1, #1 | PvE: Mega Gyarados — Water #7, #5, #5 | PvE: Mega Gyarados — Dragon #18, #9, #6 | Max: Dynamax Gyarados — Water Max #6 (B)",Magikarp #129 · Gyarados #130,8
+131,Lapras,GL Max UL,GL: Lapras #55 | GL: Shadow Lapras #75 | UL: Lapras #30 | UL: Shadow Lapras #32 | Max: Gigantamax Lapras — Ice Max #3 (A),Lapras #131,5
+133,Eevee,GL Max,GL: Umbreon #30 | Max: Dynamax Glaceon — Ice Max #2 (S) | Max: Dynamax Sylveon — Fairy Max #3 (S) | Max: Dynamax Espeon — Psychic Max #4 (SS) | Max: Dynamax Jolteon — Electric Max #5 (B) | Max: Dynamax Flareon — Fire Max #5 (B) | Max: Dynamax Leafeon — Grass Max #5 (B),Eevee #133 · Vaporeon #134 · Jolteon #135 · Flareon #136 · Espeon #196 · Umbreon #197 · Leafeon #470 · Glaceon #471 · Sylveon #700,7
 137,Porygon,Collection only,,Porygon #137 · Porygon2 #233 · Porygon-Z #474,
 138,Omanyte,LC Max,LC: Omanyte #49 | Max: Dynamax Omastar — Rock Max #3 (A),Omanyte #138 · Omastar #139,2
 140,Kabuto,Max,Max: Dynamax Kabutops — Bug Max #4 (A),Kabuto #140 · Kabutops #141,1
 142,Aerodactyl,PvE,"PvE: Mega Aerodactyl — Rock #4, #3, #2",Aerodactyl #142,1
-143,Snorlax,GL Max UL,GL: Shadow Snorlax #61 | UL: Shadow Snorlax #3 | UL: Snorlax #13 | Max: Gigantamax Snorlax — Normal Max #1 (SS),Snorlax #143 · Munchlax #446,4
-144,Articuno,Max PvE UL,UL: Articuno #77 | PvE: Galarian Articuno — Psychic #13 | PvE: Shadow Articuno — Ice #16 | PvE: Galarian Articuno — Flying #16 | Max: Dynamax Articuno — Ice Max #4 (B),Articuno #144,5
+143,Snorlax,GL Max UL,GL: Shadow Snorlax #68 | UL: Shadow Snorlax #18 | UL: Snorlax #21 | Max: Gigantamax Snorlax — Normal Max #1 (SS),Snorlax #143 · Munchlax #446,4
+144,Articuno,Max PvE UL,UL: Articuno #78 | UL: Shadow Articuno #99 | PvE: Galarian Articuno — Psychic #13 | PvE: Shadow Articuno — Ice #16 | PvE: Galarian Articuno — Flying #16 | Max: Dynamax Articuno — Ice Max #4 (B),Articuno #144,6
 144,Articuno,Max PvE,PvE: Galarian Articuno — Psychic #13 | PvE: Shadow Articuno — Ice #16 | PvE: Galarian Articuno — Flying #16 | Max: Dynamax Articuno — Ice Max #4 (B),Articuno (Galarian) #144,4
-145,Zapdos,Max PvE UL,UL: Zapdos #84 | PvE: Shadow Zapdos — Electric #13 | PvE: Shadow Zapdos — Flying #17 | Max: Dynamax Zapdos — Electric Max #2 (S),Zapdos #145,4
+145,Zapdos,Max PvE,PvE: Shadow Zapdos — Electric #13 | PvE: Shadow Zapdos — Flying #17 | Max: Dynamax Zapdos — Electric Max #2 (S),Zapdos #145,3
 145,Zapdos,Max PvE,PvE: Shadow Zapdos — Electric #13 | PvE: Shadow Zapdos — Flying #17 | Max: Dynamax Zapdos — Electric Max #2 (S),Zapdos (Galarian) #145,3
 146,Moltres,Max PvE,PvE: Shadow Moltres — Flying #7 | PvE: Shadow Moltres — Fire #11 | PvE: Moltres — Flying #14 | Max: Dynamax Moltres — Flying Max #1 (SS) | Max: Dynamax Moltres — Fire Max #4 (B),Moltres #146,5
-146,Moltres,GL Max PvE UL,GL: Moltres (Galarian) #71 | UL: Moltres (Galarian) #9 | PvE: Shadow Moltres — Flying #7 | PvE: Shadow Moltres — Fire #11 | PvE: Moltres — Flying #14 | Max: Dynamax Moltres — Flying Max #1 (SS) | Max: Dynamax Moltres — Fire Max #4 (B),Moltres (Galarian) #146,7
-147,Dratini,GL ML PvE,"GL: Shadow Dragonair #59 | GL: Dragonair #81 | ML: Shadow Dragonite #54 | ML: Dragonite #74 | PvE: Mega Dragonite — Dragon #3, #1, #1 | PvE: Mega Dragonite — Normal #14, #6, #5",Dratini #147 · Dragonair #148 · Dragonite #149,6
-150,Mewtwo,ML PvE,ML: Shadow Mewtwo #50 | ML: Mewtwo #69 | PvE: Mega X Mewtwo — Fighting #1 | PvE: Mega Y Mewtwo — Psychic #1 | PvE: Mega Y Mewtwo — Ice #3 | PvE: Mega Y Mewtwo — Ghost #4 | PvE: Mega Y Mewtwo — Normal #5 | PvE: Shadow Mewtwo — Psychic #5 | PvE: Mega Y Mewtwo — Electric #6 | PvE: Shadow Mewtwo — Ice #8 | PvE: Shadow Mewtwo — Ghost #9 | PvE: Mega X Mewtwo — Fire #16 | PvE: Shadow Mewtwo — Normal #19 | PvE: Shadow Mewtwo — Electric #20 | PvE: Shadow Mewtwo — Fighting #20,Mewtwo #150,15
+146,Moltres,GL Max PvE UL,GL: Moltres (Galarian) #88 | UL: Moltres (Galarian) #17 | PvE: Shadow Moltres — Flying #7 | PvE: Shadow Moltres — Fire #11 | PvE: Moltres — Flying #14 | Max: Dynamax Moltres — Flying Max #1 (SS) | Max: Dynamax Moltres — Fire Max #4 (B),Moltres (Galarian) #146,7
+147,Dratini,GL ML PvE,"GL: Shadow Dragonair #65 | GL: Dragonair #94 | ML: Shadow Dragonite #55 | PvE: Mega Dragonite — Dragon #3, #1, #1 | PvE: Mega Dragonite — Normal #14, #6, #5",Dratini #147 · Dragonair #148 · Dragonite #149,5
+150,Mewtwo,PvE,PvE: Mega X Mewtwo — Fighting #1 | PvE: Mega Y Mewtwo — Psychic #1 | PvE: Mega Y Mewtwo — Ice #3 | PvE: Mega Y Mewtwo — Ghost #4 | PvE: Mega Y Mewtwo — Normal #5 | PvE: Shadow Mewtwo — Psychic #5 | PvE: Mega Y Mewtwo — Electric #6 | PvE: Shadow Mewtwo — Ice #8 | PvE: Shadow Mewtwo — Ghost #9 | PvE: Mega X Mewtwo — Fire #16 | PvE: Shadow Mewtwo — Normal #19 | PvE: Shadow Mewtwo — Electric #20 | PvE: Shadow Mewtwo — Fighting #20,Mewtwo #150,13
 150,Mewtwo,PvE,PvE: Mega X Mewtwo — Fighting #1 | PvE: Mega Y Mewtwo — Psychic #1 | PvE: Mega Y Mewtwo — Ice #3 | PvE: Mega Y Mewtwo — Ghost #4 | PvE: Mega Y Mewtwo — Normal #5 | PvE: Shadow Mewtwo — Psychic #5 | PvE: Mega Y Mewtwo — Electric #6 | PvE: Shadow Mewtwo — Ice #8 | PvE: Shadow Mewtwo — Ghost #9 | PvE: Mega X Mewtwo — Fire #16 | PvE: Shadow Mewtwo — Normal #19 | PvE: Shadow Mewtwo — Electric #20 | PvE: Shadow Mewtwo — Fighting #20,Mewtwo (Armored) #150,13
 151,Mew,Collection only,,Mew #151,
 152,Chikorita,LC,LC: Shadow Chikorita #30 | LC: Chikorita #35,Chikorita #152 · Bayleef #153 · Meganium #154,2
-155,Cyndaquil,LC,LC: Shadow Cyndaquil #36,Cyndaquil #155 · Quilava #156 · Typhlosion #157 · Typhlosion (Hisuian) #157,1
-158,Totodile,GL UL,GL: Feraligatr #45 | GL: Shadow Feraligatr #56 | UL: Shadow Feraligatr #14 | UL: Feraligatr #15,Totodile #158 · Croconaw #159 · Feraligatr #160,4
+155,Cyndaquil,LC UL,LC: Shadow Cyndaquil #36 | UL: Typhlosion #33 | UL: Shadow Typhlosion #42,Cyndaquil #155 · Quilava #156 · Typhlosion #157 · Typhlosion (Hisuian) #157,3
+158,Totodile,GL UL,GL: Feraligatr #46 | GL: Shadow Feraligatr #62 | UL: Shadow Feraligatr #8 | UL: Feraligatr #11,Totodile #158 · Croconaw #159 · Feraligatr #160,4
 161,Sentret,GL,GL: Furret #47,Sentret #161 · Furret #162,1
 163,Hoothoot,Collection only,,Hoothoot #163 · Noctowl #164,
 165,Ledyba,Collection only,,Ledyba #165 · Ledian #166,
 167,Spinarak,Collection only,,Spinarak #167 · Ariados #168,
 170,Chinchou,LC,LC: Chinchou #39,Chinchou #170 · Lanturn #171,1
-175,Togepi,ML PvE UL,"UL: Togekiss #59 | ML: Togekiss #65 | PvE: Togekiss — Fairy #17, #7, #5",Togepi #175 · Togetic #176 · Togekiss #468,3
+175,Togepi,ML PvE UL,"UL: Togekiss #83 | ML: Togekiss #64 | PvE: Togekiss — Fairy #17, #7, #5",Togepi #175 · Togetic #176 · Togekiss #468,3
 177,Natu,Collection only,,Natu #177 · Xatu #178,
-179,Mareep,PvE UL,"UL: Ampharos #50 | UL: Shadow Ampharos #53 | PvE: Mega Ampharos — Electric #1, #1, #1",Mareep #179 · Flaaffy #180 · Ampharos #181,3
-183,Marill,GL,GL: Azumarill #29,Marill #183 · Azumarill #184 · Azurill #298,1
+179,Mareep,PvE UL,"UL: Ampharos #22 | UL: Shadow Ampharos #23 | PvE: Mega Ampharos — Electric #1, #1, #1",Mareep #179 · Flaaffy #180 · Ampharos #181,3
+183,Marill,GL,GL: Azumarill #31,Marill #183 · Azumarill #184 · Azurill #298,1
 185,Sudowoodo,Collection only,,Sudowoodo #185 · Bonsly #438,
-187,Hoppip,GL,GL: Jumpluff #57 | GL: Shadow Jumpluff #100,Hoppip #187 · Skiploom #188 · Jumpluff #189,2
+187,Hoppip,GL,GL: Jumpluff #66,Hoppip #187 · Skiploom #188 · Jumpluff #189,1
 190,Aipom,Collection only,,Aipom #190 · Ambipom #424,
 191,Sunkern,Collection only,,Sunkern #191 · Sunflora #192,
 193,Yanma,Collection only,,Yanma #193 · Yanmega #469,
-194,Wooper,GL LC,LC: Wooper #23 | LC: Shadow Wooper #28 | GL: Shadow Quagsire #11 | GL: Quagsire #12,Wooper #194 · Quagsire #195,4
-194,Wooper,GL,GL: Clodsire #16,Wooper (Paldean) #194 · Clodsire #980,1
+194,Wooper,GL LC,LC: Wooper #23 | LC: Shadow Wooper #28 | GL: Quagsire #9 | GL: Shadow Quagsire #10,Wooper #194 · Quagsire #195,4
+194,Wooper,GL,GL: Clodsire #19,Wooper (Paldean) #194 · Clodsire #980,1
 198,Murkrow,Collection only,,Murkrow #198 · Honchkrow #430,
 200,Misdreavus,Collection only,,Misdreavus #200 · Mismagius #429,
 201,Unown,Collection only,,Unown #201,
 202,Wobbuffet,Collection only,,Wobbuffet #202 · Wynaut #360,
 203,Girafarig,Collection only,,Girafarig #203,
-204,Pineco,GL UL,GL: Shadow Forretress #52 | GL: Forretress #65 | UL: Forretress #32 | UL: Shadow Forretress #44,Pineco #204 · Forretress #205,4
-206,Dunsparce,GL,GL: Dunsparce #20,Dunsparce #206 · Dudunsparce #982,1
-207,Gligar,Collection only,,Gligar #207 · Gliscor #472,
+204,Pineco,GL UL,GL: Shadow Forretress #73 | GL: Forretress #81 | UL: Forretress #48 | UL: Shadow Forretress #67,Pineco #204 · Forretress #205,4
+206,Dunsparce,GL,GL: Dunsparce #15,Dunsparce #206 · Dudunsparce #982,1
+207,Gligar,GL,GL: Gligar #70 | GL: Shadow Gligar #99,Gligar #207 · Gliscor #472,2
 209,Snubbull,PvE,"PvE: Shadow Granbull — Fairy #15, #6",Snubbull #209 · Granbull #210,1
 211,Qwilfish,PvE,"PvE: Shadow Overqwil — Poison #6, #4 | PvE: Overqwil — Poison #13, #10, #6",Qwilfish (Hisuian) #211 · Overqwil #904,2
 211,Qwilfish,Collection only,,Qwilfish #211,
 213,Shuckle,Collection only,,Shuckle #213,
 214,Heracross,PvE,"PvE: Mega Heracross — Bug #1, #1, #1 | PvE: Mega Heracross — Fighting #9, #6, #6 | PvE: Mega Heracross — Ground #16, #9, #4",Heracross #214,3
 215,Sneasel,Max PvE,"PvE: Shadow Weavile — Ice #12, #5 | Max: Dynamax Weavile — Ice Max #1 (SS) | Max: Dynamax Weavile — Dark Max #4 (S)",Sneasel #215 · Sneasel (Hisuian) #215 · Weavile #461 · Sneasler #903,3
-216,Teddiursa,GL ML,GL: Shadow Ursaluna #82 | ML: Ursaluna #13 | ML: Shadow Ursaluna #15,Teddiursa #216 · Ursaring #217 · Ursaluna #901,3
+216,Teddiursa,GL ML,GL: Shadow Ursaluna #96 | ML: Ursaluna #13 | ML: Shadow Ursaluna #16,Teddiursa #216 · Ursaring #217 · Ursaluna #901,3
 218,Slugma,Collection only,,Slugma #218 · Magcargo #219,
-220,Swinub,PvE UL,"UL: Shadow Piloswine #89 | PvE: Shadow Mamoswine — Ice #6, #2 | PvE: Mamoswine — Ice #13, #6, #4 | PvE: Mamoswine — Ground #26, #17, #6",Swinub #220 · Piloswine #221 · Mamoswine #473,4
+220,Swinub,PvE UL,"UL: Shadow Piloswine #95 | PvE: Shadow Mamoswine — Ice #6, #2 | PvE: Mamoswine — Ice #13, #6, #4 | PvE: Mamoswine — Ground #26, #17, #6",Swinub #220 · Piloswine #221 · Mamoswine #473,4
 222,Corsola,Collection only,,Corsola #222,
-222,Corsola,GL,GL: Corsola (Galarian) #9,Corsola (Galarian) #222,1
+222,Corsola,GL,GL: Corsola (Galarian) #8,Corsola (Galarian) #222,1
 223,Remoraid,Collection only,,Remoraid #223 · Octillery #224,
 225,Delibird,Collection only,,Delibird #225,
-226,Mantine,GL LC,LC: Mantyke #48 | GL: Mantine #35,Mantine #226 · Mantyke #458,2
+226,Mantine,GL LC,LC: Mantyke #48 | GL: Mantine #56,Mantine #226 · Mantyke #458,2
 227,Skarmory,PvE,"PvE: Mega Skarmory — Flying #6, #4, #4 | PvE: Mega Skarmory — Steel #11, #6, #5",Skarmory #227,2
 228,Houndour,PvE,"PvE: Mega Houndoom — Dark #2, #2, #2 | PvE: Mega Houndoom — Fire #27, #15, #6",Houndour #228 · Houndoom #229,2
 231,Phanpy,Collection only,,Phanpy #231 · Donphan #232,
 234,Stantler,Collection only,,Stantler #234 · Wyrdeer #899,
 235,Smeargle,Collection only,,Smeargle #235,
-241,Miltank,UL,UL: Miltank #68,Miltank #241,1
-243,Raikou,ML Max PvE UL,UL: Shadow Raikou #99 | ML: Shadow Raikou #75 | PvE: Shadow Raikou — Electric #8 | PvE: Shadow Raikou — Fighting #17 | PvE: Raikou — Electric #18 | Max: Dynamax Raikou — Electric Max #4 (A),Raikou #243,6
+241,Miltank,Collection only,,Miltank #241,
+243,Raikou,ML Max PvE,ML: Shadow Raikou #74 | PvE: Shadow Raikou — Electric #8 | PvE: Shadow Raikou — Fighting #17 | PvE: Raikou — Electric #18 | Max: Dynamax Raikou — Electric Max #4 (A),Raikou #243,5
 244,Entei,PvE,PvE: Shadow Entei — Fire #17,Entei #244,1
 245,Suicune,Collection only,,Suicune #245,
-246,Larvitar,ML PvE,"ML: Shadow Tyranitar #63 | PvE: Mega Tyranitar — Rock #2, #1, #1 | PvE: Mega Tyranitar — Dark #5, #5, #5 | PvE: Mega Tyranitar — Steel #8, #5, #4",Larvitar #246 · Pupitar #247 · Tyranitar #248,4
-249,Lugia,ML PvE,ML: Lugia #10 | ML: Shadow Lugia #20 | PvE: Shadow Lugia — Psychic #17 | PvE: Shadow Lugia — Flying #20,Lugia #249,4
-250,Ho-Oh,ML Max PvE,ML: Ho-Oh #19 | ML: Shadow Ho-Oh #42 | PvE: Shadow Ho-Oh — Psychic #18 | Max: Dynamax Ho-Oh — Normal Max #5 (A),Ho-Oh #250,4
+246,Larvitar,ML PvE,"ML: Shadow Tyranitar #59 | PvE: Mega Tyranitar — Rock #2, #1, #1 | PvE: Mega Tyranitar — Dark #5, #5, #5 | PvE: Mega Tyranitar — Steel #8, #5, #4",Larvitar #246 · Pupitar #247 · Tyranitar #248,4
+249,Lugia,ML PvE,ML: Lugia #11 | ML: Shadow Lugia #19 | PvE: Shadow Lugia — Psychic #17 | PvE: Shadow Lugia — Flying #20,Lugia #249,4
+250,Ho-Oh,ML Max PvE,ML: Ho-Oh #20 | ML: Shadow Ho-Oh #43 | PvE: Shadow Ho-Oh — Psychic #18 | Max: Dynamax Ho-Oh — Normal Max #5 (A),Ho-Oh #250,4
 251,Celebi,Collection only,,Celebi #251,
 252,Treecko,PvE,"PvE: Mega Sceptile — Grass #1, #1, #1 | PvE: Mega Sceptile — Bug #6, #6, #6",Treecko #252 · Grovyle #253 · Sceptile #254,2
 255,Torchic,PvE,"PvE: Mega Blaziken — Fire #1, #1, #1 | PvE: Mega Blaziken — Fighting #3, #2, #2",Torchic #255 · Combusken #256 · Blaziken #257,2
-258,Mudkip,GL PvE UL,"GL: Swampert #74 | GL: Shadow Swampert #75 | UL: Swampert #61 | UL: Shadow Swampert #93 | PvE: Mega Swampert — Water #1, #1, #1 | PvE: Mega Swampert — Ground #4, #2, #2 | PvE: Shadow Swampert — Water #8, #6",Mudkip #258 · Marshtomp #259 · Swampert #260,7
+258,Mudkip,GL PvE UL,"GL: Swampert #79 | GL: Shadow Swampert #80 | UL: Swampert #49 | PvE: Mega Swampert — Water #1, #1, #1 | PvE: Mega Swampert — Ground #4, #2, #2 | PvE: Shadow Swampert — Water #8, #6",Mudkip #258 · Marshtomp #259 · Swampert #260,6
 261,Poochyena,Collection only,,Poochyena #261 · Mightyena #262,
 263,Zigzagoon,Collection only,,Zigzagoon #263 · Zigzagoon (Galarian) #263 · Linoone #264 · Linoone (Galarian) #264 · Obstagoon #862,
 265,Wurmple,Collection only,,Wurmple #265 · Silcoon #266 · Beautifly #267 · Cascoon #268 · Dustox #269,
@@ -151,16 +151,16 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 280,Ralts,Max PvE,"PvE: Mega Gardevoir — Fairy #1, #1, #1 | PvE: Shadow Gardevoir — Fairy #3, #2 | PvE: Mega Gardevoir — Grass #4, #4, #4 | PvE: Mega Gardevoir — Ice #7, #3, #2 | PvE: Mega Gardevoir — Psychic #7, #2, #2 | PvE: Mega Gallade — Fighting #7, #4, #4 | PvE: Mega Gardevoir — Ghost #16, #7, #6 | PvE: Mega Gardevoir — Electric #17, #6, #4 | Max: Dynamax Gardevoir — Fairy Max #1 (SS) | Max: Dynamax Gallade — Fighting Max #4 (A) | Max: Dynamax Gardevoir — Grass Max #7 (C)",Ralts #280 · Kirlia #281 · Gardevoir #282 · Gallade #475,11
 283,Surskit,LC,LC: Surskit #46,Surskit #283 · Masquerain #284,1
 285,Shroomish,Collection only,,Shroomish #285 · Breloom #286,
-287,Slakoth,GL,GL: Vigoroth #26 | GL: Shadow Vigoroth #36,Slakoth #287 · Vigoroth #288 · Slaking #289,2
+287,Slakoth,GL,GL: Vigoroth #14 | GL: Shadow Vigoroth #18,Slakoth #287 · Vigoroth #288 · Slaking #289,2
 290,Nincada,Collection only,,Nincada #290 · Ninjask #291,
 293,Whismur,Collection only,,Whismur #293 · Loudred #294 · Exploud #295,
 296,Makuhita,Collection only,,Makuhita #296 · Hariyama #297,
 299,Nosepass,Collection only,,Nosepass #299 · Probopass #476,
 300,Skitty,Collection only,,Skitty #300 · Delcatty #301,
-302,Sableye,GL Max,GL: Shadow Sableye #17 | GL: Sableye #40 | Max: Dynamax Sableye — Ghost Max #6 (D),Sableye #302,3
+302,Sableye,GL Max,GL: Shadow Sableye #24 | GL: Sableye #41 | Max: Dynamax Sableye — Ghost Max #6 (D),Sableye #302,3
 303,Mawile,PvE,"PvE: Mega Mawile — Fairy #12, #5, #4",Mawile #303,1
 304,Aron,PvE,"PvE: Mega Aggron — Steel #7, #4, #3",Aron #304 · Lairon #305 · Aggron #306,1
-307,Meditite,GL,GL: Medicham #49,Meditite #307 · Medicham #308,1
+307,Meditite,GL,GL: Medicham #57,Meditite #307 · Medicham #308,1
 309,Electrike,PvE,"PvE: Mega Manectric — Electric #3, #3, #3",Electrike #309 · Manectric #310,1
 311,Plusle,Collection only,,Plusle #311,
 312,Minun,Collection only,,Minun #312,
@@ -172,11 +172,11 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 320,Wailmer,LC Max,LC: Shadow Wailmer #33 | Max: Dynamax Wailord — Rock Max #6 (C),Wailmer #320 · Wailord #321,2
 322,Numel,LC PvE,"LC: Shadow Numel #50 | PvE: Mega Camerupt — Fire #14, #8, #5",Numel #322 · Camerupt #323,2
 324,Torkoal,Collection only,,Torkoal #324,
-325,Spoink,GL,GL: Grumpig #85,Spoink #325 · Grumpig #326,1
+325,Spoink,GL,GL: Grumpig #100,Spoink #325 · Grumpig #326,1
 327,Spinda,Collection only,,Spinda #327,
 328,Trapinch,Max,Max: Dynamax Flygon — Ground Max #4 (A),Trapinch #328 · Vibrava #329 · Flygon #330,1
 331,Cacnea,Collection only,,Cacnea #331 · Cacturne #332,
-333,Swablu,GL PvE,"GL: Altaria #2 | GL: Shadow Altaria #7 | PvE: Mega Altaria — Fairy #5, #3, #2",Swablu #333 · Altaria #334,3
+333,Swablu,GL PvE,"GL: Altaria #6 | GL: Shadow Altaria #23 | PvE: Mega Altaria — Fairy #5, #3, #2",Swablu #333 · Altaria #334,3
 335,Zangoose,Collection only,,Zangoose #335,
 336,Seviper,Collection only,,Seviper #336,
 337,Lunatone,Collection only,,Lunatone #337,
@@ -184,42 +184,42 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 339,Barboach,LC,LC: Shadow Barboach #21 | LC: Barboach #32,Barboach #339 · Whiscash #340,2
 341,Corphish,Collection only,,Corphish #341 · Crawdaunt #342,
 343,Baltoy,Collection only,,Baltoy #343 · Claydol #344,
-345,Lileep,GL LC UL,LC: Shadow Lileep #14 | LC: Lileep #18 | GL: Cradily #62 | UL: Shadow Cradily #54 | UL: Cradily #81,Lileep #345 · Cradily #346,5
+345,Lileep,GL LC UL,LC: Shadow Lileep #14 | LC: Lileep #18 | GL: Cradily #45 | GL: Shadow Cradily #58 | UL: Shadow Cradily #63 | UL: Cradily #73,Lileep #345 · Cradily #346,6
 347,Anorith,Collection only,,Anorith #347 · Armaldo #348,
-349,Feebas,UL,UL: Shadow Milotic #63 | UL: Milotic #79,Feebas #349 · Milotic #350,2
+349,Feebas,UL,UL: Shadow Milotic #74 | UL: Milotic #86,Feebas #349 · Milotic #350,2
 351,Castform,Collection only,,Castform #351,
 351,Castform,Collection only,,Castform (Rainy) #351,
 351,Castform,Collection only,,Castform (Snowy) #351,
 351,Castform,Collection only,,Castform (Sunny) #351,
 352,Kecleon,Collection only,,Kecleon #352,
 353,Shuppet,PvE,"PvE: Mega Banette — Ghost #3, #2, #2",Shuppet #353 · Banette #354,1
-355,Duskull,GL UL,GL: Shadow Dusclops #67 | GL: Dusclops #78 | GL: Shadow Dusknoir #83 | UL: Dusknoir #22 | UL: Shadow Dusknoir #25,Duskull #355 · Dusclops #356 · Dusknoir #477,5
+355,Duskull,GL UL,GL: Shadow Dusclops #72 | GL: Shadow Dusknoir #83 | GL: Dusclops #84 | UL: Dusknoir #29 | UL: Shadow Dusknoir #35,Duskull #355 · Dusclops #356 · Dusknoir #477,5
 357,Tropius,Collection only,,Tropius #357,
 358,Chimecho,Collection only,,Chimecho #358 · Chingling #433,
 359,Absol,PvE,"PvE: Mega Absol — Dark #3, #3, #3",Absol #359,1
 361,Snorunt,PvE,"PvE: Mega Glalie — Ice #14, #7, #5",Snorunt #361 · Glalie #362 · Froslass #478,1
-363,Spheal,UL,UL: Shadow Walrein #39 | UL: Walrein #43,Spheal #363 · Sealeo #364 · Walrein #365,2
+363,Spheal,UL,UL: Shadow Walrein #31 | UL: Walrein #34,Spheal #363 · Sealeo #364 · Walrein #365,2
 366,Clamperl,Collection only,,Clamperl #366 · Huntail #367 · Gorebyss #368,
 369,Relicanth,Collection only,,Relicanth #369,
 370,Luvdisc,Collection only,,Luvdisc #370,
-371,Bagon,GL PvE,"GL: Shadow Shelgon #87 | PvE: Mega Salamence — Flying #4, #3, #3 | PvE: Mega Salamence — Fire #7, #4, #4 | PvE: Mega Salamence — Dragon #8, #4, #3",Bagon #371 · Shelgon #372 · Salamence #373,4
-374,Beldum,ML Max PvE,"ML: Metagross #4 | ML: Shadow Metagross #26 | PvE: Mega Metagross — Steel #4, #1, #1 | PvE: Mega Metagross — Bug #5, #5, #5 | PvE: Shadow Metagross — Steel #6, #3 | PvE: Mega Metagross — Psychic #11, #4, #4 | PvE: Mega Metagross — Ghost #13, #5, #4 | PvE: Shadow Metagross — Psychic #14, #5 | Max: Dynamax Metagross — Steel Max #2 (S) | Max: Dynamax Metagross — Bug Max #3 (S) | Max: Dynamax Metagross — Ghost Max #4 (B) | Max: Dynamax Metagross — Psychic Max #5 (SS)",Beldum #374 · Metang #375 · Metagross #376,12
+371,Bagon,GL ML PvE,"GL: Shadow Shelgon #93 | ML: Shadow Salamence #71 | PvE: Mega Salamence — Flying #4, #3, #3 | PvE: Mega Salamence — Fire #7, #4, #4 | PvE: Mega Salamence — Dragon #8, #4, #3",Bagon #371 · Shelgon #372 · Salamence #373,5
+374,Beldum,ML Max PvE,"ML: Metagross #4 | ML: Shadow Metagross #28 | PvE: Mega Metagross — Steel #4, #1, #1 | PvE: Mega Metagross — Bug #5, #5, #5 | PvE: Shadow Metagross — Steel #6, #3 | PvE: Mega Metagross — Psychic #11, #4, #4 | PvE: Mega Metagross — Ghost #13, #5, #4 | PvE: Shadow Metagross — Psychic #14, #5 | Max: Dynamax Metagross — Steel Max #2 (S) | Max: Dynamax Metagross — Bug Max #3 (S) | Max: Dynamax Metagross — Ghost Max #4 (B) | Max: Dynamax Metagross — Psychic Max #5 (SS)",Beldum #374 · Metang #375 · Metagross #376,12
 377,Regirock,Max,Max: Dynamax Regirock — Rock Max #4 (B),Regirock #377,1
 378,Regice,Collection only,,Regice #378,
-379,Registeel,GL UL,GL: Registeel #96 | UL: Registeel #31,Registeel #379,2
-380,Latias,ML Max PvE,ML: Shadow Latias #61 | ML: Latias #73 | PvE: Mega Latias — Psychic #6 | PvE: Mega Latias — Fairy #7 | Max: Dynamax Latias — Fairy Max #5 (B),Latias #380,5
-381,Latios,ML Max PvE,ML: Shadow Latios #33 | ML: Latios #46 | PvE: Mega Latios — Psychic #4 | PvE: Mega Latios — Dragon #11 | PvE: Shadow Latios — Psychic #12 | PvE: Mega Latios — Fighting #14 | Max: Dynamax Latios — Dragon Max #2 (S) | Max: Dynamax Latios — Psychic Max #3 (SS),Latios #381,8
-382,Kyogre,ML PvE,ML: Kyogre #5 | ML: Shadow Kyogre #34 | PvE: Primal Kyogre — Water #2 | PvE: Shadow Kyogre — Water #6 | PvE: Primal Kyogre — Ice #10,Kyogre #382,5
-383,Groudon,ML PvE,ML: Groudon #28 | ML: Shadow Groudon #48 | PvE: Primal Groudon — Ground #2 | PvE: Shadow Groudon — Ground #3 | PvE: Primal Groudon — Grass #14 | PvE: Primal Groudon — Dragon #20,Groudon #383,6
+379,Registeel,UL,UL: Registeel #44,Registeel #379,1
+380,Latias,ML Max PvE,ML: Shadow Latias #62 | ML: Latias #73 | PvE: Mega Latias — Psychic #6 | PvE: Mega Latias — Fairy #7 | Max: Dynamax Latias — Fairy Max #5 (B),Latias #380,5
+381,Latios,ML Max PvE,ML: Shadow Latios #36 | ML: Latios #51 | PvE: Mega Latios — Psychic #4 | PvE: Mega Latios — Dragon #11 | PvE: Shadow Latios — Psychic #12 | PvE: Mega Latios — Fighting #14 | Max: Dynamax Latios — Dragon Max #2 (S) | Max: Dynamax Latios — Psychic Max #3 (SS),Latios #381,8
+382,Kyogre,ML PvE,ML: Kyogre #5 | ML: Shadow Kyogre #35 | PvE: Primal Kyogre — Water #2 | PvE: Shadow Kyogre — Water #6 | PvE: Primal Kyogre — Ice #10,Kyogre #382,5
+383,Groudon,ML PvE,ML: Groudon #29 | ML: Shadow Groudon #50 | PvE: Primal Groudon — Ground #2 | PvE: Shadow Groudon — Ground #3 | PvE: Primal Groudon — Grass #14 | PvE: Primal Groudon — Dragon #20,Groudon #383,6
 384,Rayquaza,PvE,PvE: Mega Rayquaza — Flying #1 | PvE: Mega Rayquaza — Dragon #1 | PvE: Mega Rayquaza — Rock #10,Rayquaza #384,3
 385,Jirachi,ML,ML: Jirachi #67,Jirachi #385,1
 386,Deoxys,PvE,PvE: Normal Deoxys — Psychic #15,Deoxys #386,1
 386,Deoxys,PvE,PvE: Normal Deoxys — Psychic #15,Deoxys (Speed) #386,1
 386,Deoxys,PvE,PvE: Normal Deoxys — Psychic #15,Deoxys (Attack) #386,1
-386,Deoxys,GL PvE UL,GL: Deoxys (Defense) #37 | UL: Deoxys (Defense) #40 | PvE: Normal Deoxys — Psychic #15,Deoxys (Defense) #386,3
+386,Deoxys,GL PvE UL,GL: Deoxys (Defense) #37 | UL: Deoxys (Defense) #50 | PvE: Normal Deoxys — Psychic #15,Deoxys (Defense) #386,3
 387,Turtwig,LC,LC: Shadow Turtwig #29,Turtwig #387 · Grotle #388 · Torterra #389,1
 390,Chimchar,Collection only,,Chimchar #390 · Monferno #391 · Infernape #392,
-393,Piplup,GL UL,GL: Empoleon #33 | GL: Shadow Empoleon #34 | UL: Empoleon #10 | UL: Shadow Empoleon #11,Piplup #393 · Prinplup #394 · Empoleon #395,4
+393,Piplup,GL UL,GL: Empoleon #42 | GL: Shadow Empoleon #44 | UL: Empoleon #13 | UL: Shadow Empoleon #15,Piplup #393 · Prinplup #394 · Empoleon #395,4
 396,Starly,PvE,"PvE: Mega Staraptor — Normal #3, #1, #1 | PvE: Mega Staraptor — Flying #3, #2, #2",Starly #396 · Staravia #397 · Staraptor #398,2
 399,Bidoof,Collection only,,Bidoof #399 · Bibarel #400,
 401,Kricketot,Collection only,,Kricketot #401 · Kricketune #402,
@@ -228,22 +228,22 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 410,Shieldon,Collection only,,Shieldon #410 · Bastiodon #411,
 412,Burmy,Collection only,,Burmy (Plant) #412 · Wormadam (Plant) #413 · Wormadam (Sandy) #413 · Wormadam (Trash) #413 · Mothim #414,
 415,Combee,Collection only,,Combee #415 · Vespiquen #416,
-417,Pachirisu,GL,GL: Pachirisu #68,Pachirisu #417,1
+417,Pachirisu,GL,GL: Pachirisu #91,Pachirisu #417,1
 418,Buizel,Collection only,,Buizel #418 · Floatzel #419,
 420,Cherubi,Collection only,,Cherubi #420 · Cherrim (Sunshine) #421,
 422,Shellos,LC,LC: Shellos #22,Shellos #422,1
 423,Gastrodon,Collection only,,Gastrodon #423,
 425,Drifloon,Collection only,,Drifloon #425 · Drifblim #426,
-427,Buneary,PvE,"PvE: Mega Lopunny — Fighting #8, #5, #5 | PvE: Mega Lopunny — Normal #11, #5, #4",Buneary #427 · Lopunny #428,2
+427,Buneary,GL PvE,"GL: Lopunny #28 | PvE: Mega Lopunny — Fighting #8, #5, #5 | PvE: Mega Lopunny — Normal #11, #5, #4",Buneary #427 · Lopunny #428,3
 431,Glameow,Collection only,,Glameow #431 · Purugly #432,
 434,Stunky,Collection only,,Stunky #434 · Skuntank #435,
 436,Bronzor,Collection only,,Bronzor #436 · Bronzong #437,
 441,Chatot,Collection only,,Chatot #441,
 442,Spiritomb,Collection only,,Spiritomb #442,
-443,Gible,ML PvE,"ML: Shadow Garchomp #29 | ML: Garchomp #36 | PvE: Mega Garchomp — Ground #1, #1, #1 | PvE: Mega Garchomp — Dragon #4, #2, #2 | PvE: Shadow Garchomp — Ground #5, #3 | PvE: Shadow Garchomp — Dragon #7, #3",Gible #443 · Gabite #444 · Garchomp #445,6
+443,Gible,ML PvE,"ML: Shadow Garchomp #30 | ML: Garchomp #38 | PvE: Mega Garchomp — Ground #1, #1, #1 | PvE: Mega Garchomp — Dragon #4, #2, #2 | PvE: Shadow Garchomp — Ground #5, #3 | PvE: Shadow Garchomp — Dragon #7, #3",Gible #443 · Gabite #444 · Garchomp #445,6
 447,Riolu,PvE,"PvE: Mega Lucario — Fighting #2, #1, #1 | PvE: Mega Lucario — Steel #5, #2, #2",Riolu #447 · Lucario #448,2
-449,Hippopotas,GL,GL: Hippowdon #48 | GL: Shadow Hippowdon #60,Hippopotas #449 · Hippowdon #450,2
-451,Skorupi,GL UL,GL: Shadow Drapion #97 | UL: Drapion #95,Skorupi #451 · Drapion #452,2
+449,Hippopotas,GL UL,GL: Hippowdon #53 | GL: Shadow Hippowdon #63 | UL: Hippowdon #91,Hippopotas #449 · Hippowdon #450,3
+451,Skorupi,Collection only,,Skorupi #451 · Drapion #452,
 453,Croagunk,Collection only,,Croagunk #453 · Toxicroak #454,
 455,Carnivine,Collection only,,Carnivine #455,
 456,Finneon,Collection only,,Finneon #456 · Lumineon #457,
@@ -257,22 +257,22 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 480,Uxie,Collection only,,Uxie #480,
 481,Mesprit,Collection only,,Mesprit #481,
 482,Azelf,Max,Max: Dynamax Azelf — Psychic Max #2 (SS),Azelf #482,1
-483,Dialga,ML PvE,ML: Shadow Dialga #44 | ML: Dialga #51 | PvE: Shadow Dialga — Steel #9 | PvE: Shadow Dialga — Dragon #12 | PvE: Origin Dialga — Dragon #16 | PvE: Dialga — Steel #17,Dialga #483,6
-483,Dialga,ML PvE,ML: Dialga (Origin) #6 | PvE: Shadow Dialga — Steel #9 | PvE: Shadow Dialga — Dragon #12 | PvE: Origin Dialga — Dragon #16 | PvE: Dialga — Steel #17,Dialga (Origin) #483,5
-484,Palkia,ML PvE,ML: Shadow Palkia #27 | ML: Palkia #41 | PvE: Shadow Palkia — Dragon #13 | PvE: Origin Palkia — Dragon #14 | PvE: Shadow Palkia — Water #20,Palkia #484,5
+483,Dialga,ML PvE,ML: Shadow Dialga #46 | ML: Dialga #54 | PvE: Shadow Dialga — Steel #9 | PvE: Shadow Dialga — Dragon #12 | PvE: Origin Dialga — Dragon #16 | PvE: Dialga — Steel #17,Dialga #483,6
+483,Dialga,ML PvE,ML: Dialga (Origin) #7 | PvE: Shadow Dialga — Steel #9 | PvE: Shadow Dialga — Dragon #12 | PvE: Origin Dialga — Dragon #16 | PvE: Dialga — Steel #17,Dialga (Origin) #483,5
+484,Palkia,ML PvE,ML: Shadow Palkia #25 | ML: Palkia #40 | PvE: Shadow Palkia — Dragon #13 | PvE: Origin Palkia — Dragon #14 | PvE: Shadow Palkia — Water #20,Palkia #484,5
 484,Palkia,ML PvE,ML: Palkia (Origin) #1 | PvE: Shadow Palkia — Dragon #13 | PvE: Origin Palkia — Dragon #14 | PvE: Shadow Palkia — Water #20,Palkia (Origin) #484,4
-485,Heatran,ML PvE,ML: Shadow Heatran #70 | PvE: Shadow Heatran — Fire #6,Heatran #485,2
+485,Heatran,ML PvE,ML: Shadow Heatran #69 | PvE: Shadow Heatran — Fire #6,Heatran #485,2
 486,Regigigas,PvE,PvE: Shadow Regigigas — Normal #2 | PvE: Regigigas — Normal #9,Regigigas #486,2
 487,Giratina,PvE,PvE: Altered Shadow Giratina — Ghost #15 | PvE: Origin Giratina — Ghost #18,Giratina (Origin) #487,2
-487,Giratina,ML PvE UL,UL: Giratina (Altered) #16 | UL: Shadow Giratina (Altered) #28 | ML: Shadow Giratina (Altered) #43 | ML: Giratina (Altered) #55 | PvE: Altered Shadow Giratina — Ghost #15 | PvE: Origin Giratina — Ghost #18,Giratina (Altered) #487,6
-488,Cresselia,UL,UL: Cresselia #33 | UL: Shadow Cresselia #46,Cresselia #488,2
-491,Darkrai,ML PvE,ML: Shadow Darkrai #72 | PvE: Shadow Darkrai — Ghost #6 | PvE: Shadow Darkrai — Dark #6 | PvE: Darkrai — Dark #11 | PvE: Darkrai — Ghost #12 | PvE: Shadow Darkrai — Poison #18,Darkrai #491,6
+487,Giratina,ML PvE UL,UL: Giratina (Altered) #12 | UL: Shadow Giratina (Altered) #45 | ML: Shadow Giratina (Altered) #44 | ML: Giratina (Altered) #56 | PvE: Altered Shadow Giratina — Ghost #15 | PvE: Origin Giratina — Ghost #18,Giratina (Altered) #487,6
+488,Cresselia,UL,UL: Cresselia #39 | UL: Shadow Cresselia #58,Cresselia #488,2
+491,Darkrai,ML PvE,ML: Shadow Darkrai #75 | PvE: Shadow Darkrai — Ghost #6 | PvE: Shadow Darkrai — Dark #6 | PvE: Darkrai — Dark #11 | PvE: Darkrai — Ghost #12 | PvE: Shadow Darkrai — Poison #18,Darkrai #491,6
 492,Shaymin,PvE,PvE: Sky Shaymin — Grass #7,Shaymin (Sky) #492,1
 492,Shaymin,PvE,PvE: Sky Shaymin — Grass #7,Shaymin (Land) #492,1
 494,Victini,Collection only,,Victini #494,
 495,Snivy,Collection only,,Snivy #495 · Servine #496 · Serperior #497,
 498,Tepig,Collection only,,Tepig #498 · Pignite #499 · Emboar #500,
-501,Oshawott,UL,UL: Samurott #72,Oshawott #501 · Dewott #502 · Samurott #503 · Samurott (Hisuian) #503,1
+501,Oshawott,UL,UL: Samurott #79,Oshawott #501 · Dewott #502 · Samurott #503 · Samurott (Hisuian) #503,1
 504,Patrat,Collection only,,Patrat #504 · Watchog #505,
 506,Lillipup,Collection only,,Lillipup #506 · Herdier #507 · Stoutland #508,
 509,Purrloin,Collection only,,Purrloin #509 · Liepard #510,
@@ -286,8 +286,8 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 527,Woobat,Max,Max: Dynamax Swoobat — Flying Max #5 (A),Woobat #527 · Swoobat #528,1
 529,Drilbur,Max PvE,"PvE: Shadow Excadrill — Ground #8, #4 | PvE: Excadrill — Ground #14, #7, #3 | Max: Dynamax Excadrill — Ground Max #1 (SS) | Max: Dynamax Excadrill — Steel Max #3 (S)",Drilbur #529 · Excadrill #530,4
 531,Audino,Collection only,,Audino #531,
-532,Timburr,ML,ML: Shadow Conkeldurr #64,Timburr #532 · Gurdurr #533 · Conkeldurr #534,1
-535,Tympole,GL UL,GL: Seismitoad #80 | UL: Seismitoad #65,Tympole #535 · Palpitoad #536 · Seismitoad #537,2
+532,Timburr,ML,ML: Shadow Conkeldurr #58,Timburr #532 · Gurdurr #533 · Conkeldurr #534,1
+535,Tympole,GL UL,GL: Seismitoad #71 | UL: Seismitoad #14,Tympole #535 · Palpitoad #536 · Seismitoad #537,2
 538,Throh,Collection only,,Throh #538,
 539,Sawk,Collection only,,Sawk #539,
 540,Sewaddle,LC,LC: Sewaddle #45,Sewaddle #540 · Swadloon #541 · Leavanny #542,1
@@ -298,10 +298,10 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 551,Sandile,Collection only,,Sandile #551 · Krokorok #552 · Krookodile #553,
 554,Darumaka,Max PvE,"PvE: Galarian Darmanitan — Ice #15, #8, #6 | Max: Dynamax Darmanitan — Normal Max #2 (S) | Max: Dynamax Darmanitan — Fire Max #3 (A)",Darumaka #554 · Darumaka (Galarian) #554 · Darmanitan (Standard) #555 · Darmanitan (Galarian) #555,3
 556,Maractus,Collection only,,Maractus #556,
-557,Dwebble,UL,UL: Crustle #86,Dwebble #557 · Crustle #558,1
+557,Dwebble,UL,UL: Crustle #89,Dwebble #557 · Crustle #558,1
 559,Scraggy,Collection only,,Scraggy #559 · Scrafty #560,
 561,Sigilyph,Collection only,,Sigilyph #561,
-562,Yamask,UL,UL: Runerigus #41 | UL: Cofagrigus #82,Yamask #562 · Yamask (Galarian) #562 · Cofagrigus #563 · Runerigus #867,2
+562,Yamask,GL UL,GL: Runerigus #92 | UL: Runerigus #53 | UL: Shadow Cofagrigus #90 | UL: Cofagrigus #100,Yamask #562 · Yamask (Galarian) #562 · Cofagrigus #563 · Runerigus #867,4
 564,Tirtouga,LC,LC: Tirtouga #40,Tirtouga #564 · Carracosta #565,1
 566,Archen,Collection only,,Archen #566 · Archeops #567,
 568,Trubbish,Max,Max: Gigantamax Garbodor — Poison Max #1 (S) | Max: Dynamax Garbodor — Bug Max #6 (C),Trubbish #568 · Garbodor #569,2
@@ -315,7 +315,7 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 587,Emolga,Collection only,,Emolga #587,
 588,Karrablast,Collection only,,Karrablast #588 · Escavalier #589,
 590,Foongus,LC,LC: Foongus #6 | LC: Shadow Foongus #10,Foongus #590 · Amoonguss #591,2
-592,Frillish,GL LC UL,LC: Frillish #7 | GL: Jellicent #21 | UL: Jellicent #17,Frillish #592 · Jellicent #593,3
+592,Frillish,GL LC UL,LC: Frillish #7 | GL: Jellicent #22 | UL: Jellicent #20,Frillish #592 · Jellicent #593,3
 594,Alomomola,Collection only,,Alomomola #594,
 595,Joltik,Collection only,,Joltik #595 · Galvantula #596,
 597,Ferroseed,LC,LC: Ferroseed #24,Ferroseed #597 · Ferrothorn #598,1
@@ -327,51 +327,51 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 613,Cubchoo,Collection only,,Cubchoo #613 · Beartic #614,
 615,Cryogonal,Max,Max: Dynamax Cryogonal — Ice Max #5 (B),Cryogonal #615,1
 616,Shelmet,Collection only,,Shelmet #616 · Accelgor #617,
-618,Stunfisk,GL,GL: Stunfisk #22,Stunfisk #618,1
-618,Stunfisk,GL,GL: Stunfisk (Galarian) #89,Stunfisk (Galarian) #618,1
+618,Stunfisk,GL,GL: Stunfisk #25,Stunfisk #618,1
+618,Stunfisk,GL UL,GL: Stunfisk (Galarian) #13 | UL: Stunfisk (Galarian) #82,Stunfisk (Galarian) #618,2
 619,Mienfoo,Collection only,,Mienfoo #619 · Mienshao #620,
 621,Druddigon,Collection only,,Druddigon #621,
 622,Golett,PvE,"PvE: Shadow Golurk — Ground #12, #6",Golett #622 · Golurk #623,1
-624,Pawniard,ML UL,UL: Kingambit #98 | ML: Kingambit #52,Pawniard #624 · Bisharp #625 · Kingambit #983,2
+624,Pawniard,ML,ML: Kingambit #53,Pawniard #624 · Bisharp #625 · Kingambit #983,1
 626,Bouffalant,Collection only,,Bouffalant #626,
 627,Rufflet,Collection only,,Rufflet #627 · Braviary #628 · Braviary (Hisuian) #628,
-629,Vullaby,GL,GL: Mandibuzz #53,Vullaby #629 · Mandibuzz #630,1
+629,Vullaby,GL,GL: Mandibuzz #67,Vullaby #629 · Mandibuzz #630,1
 631,Heatmor,Collection only,,Heatmor #631,
 632,Durant,Collection only,,Durant #632,
-633,Deino,GL ML Max UL,GL: Shadow Hydreigon #15 | GL: Hydreigon #70 | UL: Shadow Hydreigon #97 | ML: Shadow Hydreigon #58 | Max: Dynamax Hydreigon — Dark Max #2 (S) | Max: Dynamax Hydreigon — Dragon Max #3 (A),Deino #633 · Zweilous #634 · Hydreigon #635,6
+633,Deino,GL ML Max UL,GL: Shadow Hydreigon #12 | GL: Hydreigon #54 | UL: Shadow Hydreigon #36 | UL: Hydreigon #68 | ML: Shadow Hydreigon #47 | Max: Dynamax Hydreigon — Dark Max #2 (S) | Max: Dynamax Hydreigon — Dragon Max #3 (A),Deino #633 · Zweilous #634 · Hydreigon #635,7
 636,Larvesta,Collection only,,Larvesta #636 · Volcarona #637,
 638,Cobalion,Collection only,,Cobalion #638,
 639,Terrakion,PvE,PvE: Terrakion — Fighting #12 | PvE: Terrakion — Rock #14,Terrakion #639,2
-640,Virizion,UL,UL: Virizion #6,Virizion #640,1
+640,Virizion,UL,UL: Virizion #7,Virizion #640,1
 641,Tornadus,Collection only,,Tornadus (Therian) #641,
 641,Tornadus,Collection only,,Tornadus (Incarnate) #641,
 642,Thundurus,PvE,PvE: Shadow Therian Thundurus — Electric #5 | PvE: Therian Thundurus — Electric #15,Thundurus (Therian) #642,2
 642,Thundurus,PvE,PvE: Shadow Therian Thundurus — Electric #5 | PvE: Therian Thundurus — Electric #15,Thundurus (Incarnate) #642,2
 643,Reshiram,ML PvE,ML: Reshiram #8 | ML: Shadow Reshiram #9 | PvE: Shadow Reshiram — Fire #4 | PvE: Reshiram — Fire #10,Reshiram #643,4
-644,Zekrom,ML PvE,ML: Zekrom #24 | ML: Shadow Zekrom #25 | PvE: Zekrom — Electric #12,Zekrom #644,3
-645,Landorus,ML PvE,ML: Landorus (Therian) #37 | PvE: Therian Landorus — Ground #6 | PvE: Shadow Incarnate Landorus — Ground #7 | PvE: Shadow Incarnate Landorus — Rock #19,Landorus (Therian) #645,4
-645,Landorus,PvE,PvE: Therian Landorus — Ground #6 | PvE: Shadow Incarnate Landorus — Ground #7 | PvE: Shadow Incarnate Landorus — Rock #19,Landorus (Incarnate) #645,3
-646,Kyurem,ML PvE UL,UL: Kyurem #91 | ML: Kyurem #53 | PvE: White Kyurem — Ice #1 | PvE: Black Kyurem — Dragon #5 | PvE: Black Kyurem — Ghost #11 | PvE: White Kyurem — Steel #16,Kyurem #646,6
-646,Kyurem,ML PvE,ML: Kyurem (Black) #11 | PvE: White Kyurem — Ice #1 | PvE: Black Kyurem — Dragon #5 | PvE: Black Kyurem — Ghost #11 | PvE: White Kyurem — Steel #16,Kyurem (Black) #646,5
-647,Keldeo,ML PvE,ML: Keldeo (Ordinary) #32 | PvE: Resolute Keldeo — Fighting #4,Keldeo (Ordinary) #647,2
-648,Meloetta,ML,ML: Meloetta (Aria) #49,Meloetta (Aria) #648,1
+644,Zekrom,ML PvE,ML: Zekrom #26 | ML: Shadow Zekrom #27 | PvE: Zekrom — Electric #12,Zekrom #644,3
+645,Landorus,ML PvE,ML: Landorus (Therian) #21 | PvE: Therian Landorus — Ground #6 | PvE: Shadow Incarnate Landorus — Ground #7 | PvE: Shadow Incarnate Landorus — Rock #19,Landorus (Therian) #645,4
+645,Landorus,ML PvE,ML: Shadow Landorus (Incarnate) #61 | PvE: Therian Landorus — Ground #6 | PvE: Shadow Incarnate Landorus — Ground #7 | PvE: Shadow Incarnate Landorus — Rock #19,Landorus (Incarnate) #645,4
+646,Kyurem,ML PvE,ML: Kyurem #52 | PvE: White Kyurem — Ice #1 | PvE: Black Kyurem — Dragon #5 | PvE: Black Kyurem — Ghost #11 | PvE: White Kyurem — Steel #16,Kyurem #646,5
+646,Kyurem,ML PvE,ML: Kyurem (Black) #10 | PvE: White Kyurem — Ice #1 | PvE: Black Kyurem — Dragon #5 | PvE: Black Kyurem — Ghost #11 | PvE: White Kyurem — Steel #16,Kyurem (Black) #646,5
+647,Keldeo,ML PvE,ML: Keldeo (Ordinary) #34 | PvE: Resolute Keldeo — Fighting #4,Keldeo (Ordinary) #647,2
+648,Meloetta,ML,ML: Meloetta (Aria) #48,Meloetta (Aria) #648,1
 649,Genesect,PvE,PvE: Normal Genesect — Bug #14,Genesect #649,1
 650,Chespin,PvE,"PvE: Mega Chesnaught — Grass #2, #2, #2 | PvE: Shadow Chesnaught — Grass #6, #5",Chespin #650 · Quilladin #651 · Chesnaught #652,2
 653,Fennekin,LC PvE,"LC: Fennekin #38 | PvE: Mega Delphox — Fire #2, #2, #2 | PvE: Mega Delphox — Normal #4, #2, #2 | PvE: Mega Delphox — Psychic #10, #3, #3 | PvE: Shadow Delphox — Fire #12, #6",Fennekin #653 · Braixen #654 · Delphox #655,5
-656,Froakie,PvE,"PvE: Mega Greninja — Water #3, #2, #2",Froakie #656 · Frogadier #657 · Greninja #658,1
-659,Bunnelby,GL,GL: Diggersby #72,Bunnelby #659 · Diggersby #660,1
-661,Fletchling,GL UL,GL: Talonflame #84 | GL: Shadow Talonflame #99 | UL: Talonflame #34 | UL: Shadow Talonflame #52,Fletchling #661 · Fletchinder #662 · Talonflame #663,4
+656,Froakie,PvE UL,"UL: Shadow Greninja #26 | UL: Greninja #46 | PvE: Mega Greninja — Water #3, #2, #2",Froakie #656 · Frogadier #657 · Greninja #658,3
+659,Bunnelby,GL,GL: Diggersby #69,Bunnelby #659 · Diggersby #660,1
+661,Fletchling,UL,UL: Talonflame #41 | UL: Shadow Talonflame #51,Fletchling #661 · Fletchinder #662 · Talonflame #663,2
 664,Scatterbug,Collection only,,Scatterbug #664 · Vivillon #666,
 667,Litleo,LC,LC: Litleo #43,Litleo #667 · Pyroar #668,1
-669,Flabebe,GL ML UL,GL: Florges #10 | UL: Florges #8 | ML: Florges #45,Flabebe #669 · Floette #670 · Florges #671,3
+669,Flabebe,GL ML UL,GL: Florges #7 | UL: Florges #6 | ML: Florges #33,Flabebe #669 · Floette #670 · Florges #671,3
 672,Skiddo,Collection only,,Skiddo #672 · Gogoat #673,
 674,Pancham,Collection only,,Pancham #674 · Pangoro #675,
 676,Furfrou,Collection only,,Furfrou #676,
 677,Espurr,Collection only,,Espurr #677 · Meowstic (Male) #678,
-679,Honedge,GL UL,GL: Aegislash (Shield) #76 | GL: Doublade #77 | UL: Doublade #85,Honedge #679 · Doublade #680 · Aegislash (Shield) #681,3
-682,Spritzee,UL,UL: Aromatisse #76,Spritzee #682 · Aromatisse #683,1
+679,Honedge,GL,GL: Doublade #87 | GL: Aegislash (Shield) #89,Honedge #679 · Doublade #680 · Aegislash (Shield) #681,2
+682,Spritzee,GL UL,GL: Aromatisse #90 | UL: Aromatisse #77,Spritzee #682 · Aromatisse #683,2
 684,Swirlix,Collection only,,Swirlix #684 · Slurpuff #685,
-686,Inkay,GL PvE UL,"GL: Malamar #38 | GL: Shadow Malamar #39 | UL: Shadow Malamar #51 | UL: Malamar #60 | PvE: Mega Malamar — Psychic #16, #6, #5",Inkay #686 · Malamar #687,5
+686,Inkay,GL PvE UL,"GL: Shadow Malamar #40 | GL: Malamar #48 | UL: Shadow Malamar #70 | UL: Malamar #81 | PvE: Mega Malamar — Psychic #16, #6, #5",Inkay #686 · Malamar #687,5
 688,Binacle,LC,LC: Binacle #15,Binacle #688 · Barbaracle #689,1
 690,Skrelp,LC,LC: Skrelp #1,Skrelp #690 · Dragalge #691,1
 692,Clauncher,Collection only,,Clauncher #692 · Clawitzer #693,
@@ -380,28 +380,28 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 698,Amaura,Collection only,,Amaura #698 · Aurorus #699,
 701,Hawlucha,Collection only,,Hawlucha #701,
 702,Dedenne,Collection only,,Dedenne #702,
-703,Carbink,GL,GL: Carbink #32,Carbink #703,1
-704,Goomy,ML,ML: Goodra #66,Goomy #704 · Sliggoo #705 · Sliggoo (Hisuian) #705 · Goodra #706 · Goodra (Hisuian) #706,1
+703,Carbink,Collection only,,Carbink #703,
+704,Goomy,ML,ML: Goodra #65,Goomy #704 · Sliggoo #705 · Sliggoo (Hisuian) #705 · Goodra #706 · Goodra (Hisuian) #706,1
 707,Klefki,Collection only,,Klefki #707,
 708,Phantump,Collection only,,Phantump #708 · Trevenant #709,
-710,Pumpkaboo,GL LC,LC: Pumpkaboo (Super) #5 | LC: Pumpkaboo (Average) #9 | LC: Pumpkaboo (Large) #11 | LC: Pumpkaboo (Small) #12 | GL: Gourgeist (Large) #86 | GL: Gourgeist (Super) #91 | GL: Gourgeist (Average) #94 | GL: Gourgeist (Small) #98,Pumpkaboo (Large) #710 · Pumpkaboo (Small) #710 · Pumpkaboo (Super) #710 · Pumpkaboo (Average) #710 · Gourgeist (Large) #711 · Gourgeist (Small) #711 · Gourgeist (Super) #711 · Gourgeist (Average) #711,8
+710,Pumpkaboo,LC,LC: Pumpkaboo (Super) #5 | LC: Pumpkaboo (Average) #9 | LC: Pumpkaboo (Large) #11 | LC: Pumpkaboo (Small) #12,Pumpkaboo (Large) #710 · Pumpkaboo (Small) #710 · Pumpkaboo (Super) #710 · Pumpkaboo (Average) #710 · Gourgeist (Large) #711 · Gourgeist (Small) #711 · Gourgeist (Super) #711 · Gourgeist (Average) #711,4
 712,Bergmite,Collection only,,Bergmite #712 · Avalugg #713 · Avalugg (Hisuian) #713,
 714,Noibat,Collection only,,Noibat #714 · Noivern #715,
-716,Xerneas,ML PvE,ML: Xerneas #16 | PvE: Xerneas — Fairy #11 | PvE: Xerneas — Normal #20,Xerneas #716,3
-717,Yveltal,ML PvE,ML: Yveltal #39 | PvE: Yveltal — Flying #13,Yveltal #717,2
+716,Xerneas,ML PvE,ML: Xerneas #15 | PvE: Xerneas — Fairy #11 | PvE: Xerneas — Normal #20,Xerneas #716,3
+717,Yveltal,ML PvE,ML: Yveltal #42 | PvE: Yveltal — Flying #13,Yveltal #717,2
 718,Zygarde,Collection only,,Zygarde (50% Forme) #718,
 718,Zygarde,Collection only,,Zygarde (10% Forme) #718,
-718,Zygarde,ML UL,UL: Zygarde (Complete Forme) #5 | ML: Zygarde (Complete Forme) #7,Zygarde (Complete Forme) #718,2
+718,Zygarde,ML UL,UL: Zygarde (Complete Forme) #4 | ML: Zygarde (Complete Forme) #6,Zygarde (Complete Forme) #718,2
 719,Diancie,PvE,PvE: Mega Diancie — Normal #1 | PvE: Mega Diancie — Rock #1,Diancie #719,2
 720,Hoopa,PvE,PvE: Unbound Hoopa — Psychic #19,Hoopa #720,1
 720,Hoopa,PvE,PvE: Unbound Hoopa — Psychic #19,Hoopa (Unbound) #720,1
-721,Volcanion,Collection only,,Volcanion #721,
+721,Volcanion,ML,ML: Volcanion #72,Volcanion #721,1
 722,Rowlet,Collection only,,Rowlet #722 · Dartrix #723 · Decidueye #724 · Decidueye (Hisuian) #724,
 725,Litten,Collection only,,Litten #725 · Torracat #726 · Incineroar #727,
-728,Popplio,ML UL,UL: Primarina #55 | ML: Primarina #38,Popplio #728 · Brionne #729 · Primarina #730,2
-731,Pikipek,UL,UL: Toucannon #42 | UL: Shadow Toucannon #49,Pikipek #731 · Trumbeak #732 · Toucannon #733,2
+728,Popplio,ML UL,UL: Primarina #61 | ML: Primarina #41,Popplio #728 · Brionne #729 · Primarina #730,2
+731,Pikipek,UL,UL: Toucannon #54 | UL: Shadow Toucannon #65,Pikipek #731 · Trumbeak #732 · Toucannon #733,2
 734,Yungoos,Collection only,,Yungoos #734 · Gumshoos #735,
-736,Grubbin,GL,GL: Charjabug #44 | GL: Shadow Charjabug #50,Grubbin #736 · Charjabug #737 · Vikavolt #738,2
+736,Grubbin,GL,GL: Charjabug #36 | GL: Shadow Charjabug #43,Grubbin #736 · Charjabug #737 · Vikavolt #738,2
 739,Crabrawler,Collection only,,Crabrawler #739 · Crabominable #740,
 741,Oricorio,Collection only,,Oricorio (Pa'u) #741,
 741,Oricorio,Collection only,,Oricorio (Baile) #741,
@@ -409,63 +409,64 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 741,Oricorio,Collection only,,Oricorio (Pom-Pom) #741,
 742,Cutiefly,Collection only,,Cutiefly #742 · Ribombee #743,
 744,Rockruff,Collection only,,Rockruff #744 · Lycanroc (Dusk) #745 · Lycanroc (Midday) #745 · Lycanroc (Midnight) #745,
-747,Mareanie,Collection only,,Mareanie #747 · Toxapex #748,
+747,Mareanie,GL,GL: Toxapex #27,Mareanie #747 · Toxapex #748,1
 749,Mudbray,Collection only,,Mudbray #749 · Mudsdale #750,
-751,Dewpider,GL LC,LC: Dewpider #8 | GL: Araquanid #19 | GL: Shadow Araquanid #41,Dewpider #751 · Araquanid #752,3
+751,Dewpider,GL LC,LC: Dewpider #8 | GL: Araquanid #35 | GL: Shadow Araquanid #51,Dewpider #751 · Araquanid #752,3
 753,Fomantis,LC,LC: Fomantis #4,Fomantis #753 · Lurantis #754,1
 755,Morelull,Collection only,,Morelull #755 · Shiinotic #756,
 757,Salandit,Collection only,,Salandit #757 · Salazzle #758,
 759,Stufful,Collection only,,Stufful #759 · Bewear #760,
 761,Bounsweet,Max,Max: Dynamax Tsareena — Grass Max #4 (B) | Max: Dynamax Tsareena — Fairy Max #6 (B),Bounsweet #761 · Steenee #762 · Tsareena #763,2
 764,Comfey,Collection only,,Comfey #764,
-765,Oranguru,GL UL,GL: Oranguru #95 | UL: Oranguru #64,Oranguru #765,2
+765,Oranguru,UL,UL: Oranguru #52,Oranguru #765,1
 766,Passimian,Collection only,,Passimian #766,
-767,Wimpod,UL,UL: Shadow Golisopod #58 | UL: Golisopod #70,Wimpod #767 · Golisopod #768,2
-769,Sandygast,Collection only,,Sandygast #769 · Palossand #770,
+767,Wimpod,UL,UL: Shadow Golisopod #88 | UL: Golisopod #93,Wimpod #767 · Golisopod #768,2
+769,Sandygast,UL,UL: Palossand #75,Sandygast #769 · Palossand #770,1
+771,Pyukumuku,GL,GL: Pyukumuku #61,Pyukumuku #771,1
 774,Minior,Collection only,,Minior (Core) #774,
 775,Komala,Collection only,,Komala #775,
-776,Turtonator,GL UL,GL: Turtonator #64 | UL: Turtonator #75,Turtonator #776,2
+776,Turtonator,GL UL,GL: Turtonator #74 | UL: Turtonator #62,Turtonator #776,2
 777,Togedemaru,Collection only,,Togedemaru #777,
-778,Mimikyu,GL UL,GL: Mimikyu #4 | UL: Mimikyu #7,Mimikyu #778,2
+778,Mimikyu,GL UL,GL: Mimikyu #2 | UL: Mimikyu #9,Mimikyu #778,2
 779,Bruxish,Collection only,,Bruxish #779,
 780,Drampa,Max,Max: Dynamax Drampa — Dragon Max #5 (B),Drampa #780,1
 781,Dhelmise,Collection only,,Dhelmise #781,
-782,Jangmo-o,UL,UL: Kommo-o #87,Jangmo-o #782 · Hakamo-o #783 · Kommo-o #784,1
+782,Jangmo-o,UL,UL: Kommo-o #97,Jangmo-o #782 · Hakamo-o #783 · Kommo-o #784,1
 785,Tapu Koko,PvE,PvE: Tapu Koko — Fairy #10 | PvE: Tapu Koko — Normal #13,Tapu Koko #785,2
-786,Tapu Lele,ML PvE,ML: Tapu Lele #60 | PvE: Tapu Lele — Fairy #9,Tapu Lele #786,2
+786,Tapu Lele,ML PvE,ML: Tapu Lele #63 | PvE: Tapu Lele — Fairy #9,Tapu Lele #786,2
 787,Tapu Bulu,PvE,PvE: Tapu Bulu — Fairy #13 | PvE: Tapu Bulu — Grass #18,Tapu Bulu #787,2
 788,Tapu Fini,Collection only,,Tapu Fini #788,
-791,Solgaleo,ML PvE,ML: Lunala #12 | ML: Solgaleo #35 | PvE: Lunala — Ghost #8,Solgaleo #791 · Lunala #792,3
+791,Solgaleo,ML PvE,ML: Lunala #12 | ML: Solgaleo #37 | PvE: Lunala — Ghost #8,Solgaleo #791 · Lunala #792,3
 793,Nihilego,PvE,PvE: Nihilego — Poison #5,Nihilego #793,1
 794,Buzzwole,Collection only,,Buzzwole #794,
 795,Pheromosa,Collection only,,Pheromosa #795,
 796,Xurkitree,PvE,PvE: Xurkitree — Electric #11 | PvE: Xurkitree — Grass #15 | PvE: Xurkitree — Fairy #18,Xurkitree #796,3
 797,Celesteela,Collection only,,Celesteela #797,
 798,Kartana,PvE,PvE: Kartana — Grass #5 | PvE: Kartana — Bug #15,Kartana #798,2
-799,Guzzlord,GL UL,GL: Guzzlord #42 | UL: Guzzlord #18,Guzzlord #799,2
+799,Guzzlord,GL UL,GL: Guzzlord #29 | UL: Guzzlord #16,Guzzlord #799,2
 800,Necrozma,PvE,PvE: Dawn Wings Necrozma — Ghost #2 | PvE: Dusk Mane Necrozma — Steel #3 | PvE: Dusk Mane Necrozma — Psychic #20,Necrozma #800,3
-800,Necrozma,ML PvE,ML: Necrozma (Dusk Mane) #21 | PvE: Dawn Wings Necrozma — Ghost #2 | PvE: Dusk Mane Necrozma — Steel #3 | PvE: Dusk Mane Necrozma — Psychic #20,Necrozma (Dusk Mane) #800,4
+800,Necrozma,ML PvE,ML: Necrozma (Dusk Mane) #23 | PvE: Dawn Wings Necrozma — Ghost #2 | PvE: Dusk Mane Necrozma — Steel #3 | PvE: Dusk Mane Necrozma — Psychic #20,Necrozma (Dusk Mane) #800,4
 800,Necrozma,ML PvE,ML: Necrozma (Dawn Wings) #14 | PvE: Dawn Wings Necrozma — Ghost #2 | PvE: Dusk Mane Necrozma — Steel #3 | PvE: Dusk Mane Necrozma — Psychic #20,Necrozma (Dawn Wings) #800,4
 802,Marshadow,ML,ML: Marshadow #22,Marshadow #802,1
 803,Poipole,PvE,PvE: Naganadel — Poison #7,Poipole #803 · Naganadel #804,1
 805,Stakataka,Collection only,,Stakataka #805,
 806,Blacephalon,PvE,PvE: Blacephalon — Fire #5 | PvE: Blacephalon — Ghost #19,Blacephalon #806,2
 807,Zeraora,PvE,PvE: Zeraora — Electric #7,Zeraora #807,1
-808,Meltan,GL ML UL,GL: Melmetal #1 | UL: Melmetal #12 | ML: Melmetal #30,Meltan #808 · Melmetal #809,3
-810,Grookey,GL LC ML Max PvE UL,"LC: Grookey #34 | GL: Rillaboom #28 | UL: Rillaboom #26 | ML: Rillaboom #40 | PvE: Rillaboom — Grass #13, #10, #6 | Max: Gigantamax Rillaboom — Grass Max #1 (SS) | Max: Dynamax Rillaboom — Normal Max #4 (A)",Grookey #810 · Thwackey #811 · Rillaboom #812,7
+808,Meltan,GL ML UL,GL: Melmetal #1 | UL: Melmetal #27 | ML: Melmetal #32,Meltan #808 · Melmetal #809,3
+810,Grookey,GL LC ML Max PvE UL,"LC: Grookey #34 | GL: Rillaboom #26 | UL: Rillaboom #25 | ML: Rillaboom #45 | PvE: Rillaboom — Grass #13, #10, #6 | Max: Gigantamax Rillaboom — Grass Max #1 (SS) | Max: Dynamax Rillaboom — Normal Max #4 (A)",Grookey #810 · Thwackey #811 · Rillaboom #812,7
 813,Scorbunny,Max,Max: Gigantamax Cinderace — Fire Max #1 (SS),Scorbunny #813 · Raboot #814 · Cinderace #815,1
 816,Sobble,Max PvE,"PvE: Inteleon — Water #16, #13, #6 | Max: Gigantamax Inteleon — Water Max #1 (SS) | Max: Dynamax Inteleon — Normal Max #3 (S)",Sobble #816 · Drizzile #817 · Inteleon #818,3
 819,Skwovet,Collection only,,Skwovet #819 · Greedent #820,
-821,Rookidee,GL Max UL,GL: Corviknight #8 | GL: Shadow Corviknight #13 | UL: Corviknight #2 | UL: Shadow Corviknight #4 | Max: Dynamax Corviknight — Flying Max #4 (A),Rookidee #821 · Corvisquire #822 · Corviknight #823,5
+821,Rookidee,GL Max UL,GL: Corviknight #11 | GL: Shadow Corviknight #17 | UL: Corviknight #2 | UL: Shadow Corviknight #5 | Max: Dynamax Corviknight — Flying Max #4 (A),Rookidee #821 · Corvisquire #822 · Corviknight #823,5
 824,Blipbug,Collection only,,Blipbug #824 · Dottler #825 · Orbeetle #826,
-827,Nickit,GL,GL: Thievul #18,Nickit #827 · Thievul #828,1
+827,Nickit,GL,GL: Thievul #49,Nickit #827 · Thievul #828,1
 829,Gossifleur,Collection only,,Gossifleur #829 · Eldegoss #830,
 831,Wooloo,Collection only,,Wooloo #831 · Dubwool #832,
 835,Yamper,Collection only,,Yamper #835 · Boltund #836,
-837,Rolycoly,Collection only,,Rolycoly #837 · Carkol #838 · Coalossal #839,
+837,Rolycoly,UL,UL: Coalossal #87,Rolycoly #837 · Carkol #838 · Coalossal #839,1
 840,Applin,Collection only,,Applin #840 · Flapple #841 · Appletun #842 · Dipplin #1011 · Hydrapple #1019,
 843,Silicobra,Collection only,,Silicobra #843 · Sandaconda #844,
-845,Cramorant,GL UL,GL: Cramorant #5 | UL: Cramorant #19,Cramorant #845,2
+845,Cramorant,GL UL,GL: Cramorant #4 | UL: Cramorant #24,Cramorant #845,2
 846,Arrokuda,Collection only,,Arrokuda #846 · Barraskewda #847,
 848,Toxel,Max,Max: Gigantamax Toxtricity — Electric Max #1 (SS) | Max: Dynamax Toxtricity (Amped Form) — Poison Max #2 (A),Toxel #848 · Toxtricity #849,2
 850,Sizzlipede,Max,Max: Dynamax Centiskorch — Bug Max #1 (SS),Sizzlipede #850 · Centiskorch #851,1
@@ -479,25 +480,25 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 874,Stonjourner,Collection only,,Stonjourner #874,
 876,Indeedee,Collection only,,Indeedee (Male) #876,
 876,Indeedee,Collection only,,Indeedee (Female) #876,
-877,Morpeko,GL,GL: Morpeko (Full Belly) #54,Morpeko (Full Belly) #877,1
+877,Morpeko,GL,GL: Morpeko (Full Belly) #76,Morpeko (Full Belly) #877,1
 884,Duraludon,Max,Max: Dynamax Duraludon — Dragon Max #4 (B) | Max: Dynamax Duraludon — Steel Max #5 (A),Duraludon #884,2
 885,Dreepy,Collection only,,Dreepy #885 · Drakloak #886 · Dragapult #887,
 888,Zacian,Max PvE,PvE: Crowned Sword Zacian — Steel #1 | PvE: Crowned Sword Zacian — Fairy #2 | PvE: Crowned Sword Zacian — Normal #7 | Max: Crowned Sword Zacian — Steel Max #1 (SS),Zacian (Hero) #888,4
 888,Zacian,ML Max PvE,ML: Zacian (Crowned Sword) #2 | PvE: Crowned Sword Zacian — Steel #1 | PvE: Crowned Sword Zacian — Fairy #2 | PvE: Crowned Sword Zacian — Normal #7 | Max: Crowned Sword Zacian — Steel Max #1 (SS),Zacian (Crowned Sword) #888,5
 889,Zamazenta,Max PvE,PvE: Crowned Shield Zamazenta — Steel #2 | PvE: Crowned Shield Zamazenta — Ice #9 | Max: Crowned Shield Zamazenta — Steel Max #4 (S),Zamazenta (Hero) #889,3
-889,Zamazenta,ML Max PvE,ML: Zamazenta (Crowned Shield) #18 | PvE: Crowned Shield Zamazenta — Steel #2 | PvE: Crowned Shield Zamazenta — Ice #9 | Max: Crowned Shield Zamazenta — Steel Max #4 (S),Zamazenta (Crowned Shield) #889,4
-890,Eternatus,ML Max PvE,ML: Eternatus #17 | PvE: Eternatus — Dragon #2 | PvE: Eternatus — Poison #3 | Max: Eternatus — Dragon Max #1 (SS),Eternatus #890,4
+889,Zamazenta,ML Max PvE,ML: Zamazenta (Crowned Shield) #17 | PvE: Crowned Shield Zamazenta — Steel #2 | PvE: Crowned Shield Zamazenta — Ice #9 | Max: Crowned Shield Zamazenta — Steel Max #4 (S),Zamazenta (Crowned Shield) #889,4
+890,Eternatus,ML Max PvE,ML: Eternatus #18 | PvE: Eternatus — Dragon #2 | PvE: Eternatus — Poison #3 | Max: Eternatus — Dragon Max #1 (SS),Eternatus #890,4
 891,Kubfu,Max,Max: Dynamax Urshifu (Rapid Strike Style) — Fighting Max #2 (S) | Max: Dynamax Urshifu (Single Strike Style) — Dark Max #3 (S) | Max: Dynamax Urshifu (Rapid Strike Style) — Water Max #4 (A),Kubfu #891 · Urshifu (Rapid Strike) #892 · Urshifu (Single Strike) #892,3
 893,Zarude,PvE,PvE: Zarude — Grass #8,Zarude #893,1
 894,Regieleki,PvE,PvE: Regieleki — Electric #10 | PvE: Regieleki — Normal #12,Regieleki #894,2
-895,Regidrago,GL UL,GL: Regidrago #92 | UL: Regidrago #29,Regidrago #895,2
-905,Enamorus,ML PvE,ML: Enamorus (Therian) #57 | PvE: Incarnate Enamorus — Fairy #4 | PvE: Incarnate Enamorus — Flying #11,Enamorus (Therian) #905,3
+895,Regidrago,GL UL,GL: Regidrago #95 | UL: Regidrago #43,Regidrago #895,2
+905,Enamorus,ML PvE,ML: Enamorus (Therian) #39 | PvE: Incarnate Enamorus — Fairy #4 | PvE: Incarnate Enamorus — Flying #11,Enamorus (Therian) #905,3
 905,Enamorus,PvE,PvE: Incarnate Enamorus — Fairy #4 | PvE: Incarnate Enamorus — Flying #11,Enamorus (Incarnate) #905,2
 906,Sprigatito,Collection only,,Sprigatito #906 · Floragato #907 · Meowscarada #908,
-909,Fuecoco,UL,UL: Skeledirge #20,Fuecoco #909 · Crocalor #910 · Skeledirge #911,1
+909,Fuecoco,UL,UL: Skeledirge #19,Fuecoco #909 · Crocalor #910 · Skeledirge #911,1
 912,Quaxly,Collection only,,Quaxly #912 · Quaxwell #913 · Quaquaval #914,
-915,Lechonk,UL,UL: Oinkologne (Female) #80,Lechonk #915 · Oinkologne #916 · Oinkologne (Female) #916,1
-917,Tarountula,GL,GL: Spidops #93,Tarountula #917 · Spidops #918,1
+915,Lechonk,UL,UL: Oinkologne (Female) #71,Lechonk #915 · Oinkologne #916 · Oinkologne (Female) #916,1
+917,Tarountula,Collection only,,Tarountula #917 · Spidops #918,
 919,Nymble,Collection only,,Nymble #919 · Lokix #920,
 921,Pawmi,Collection only,,Pawmi #921 · Pawmo #922 · Pawmot #923,
 924,Tandemaus,Collection only,,Tandemaus #924 · Maushold #925,
@@ -506,7 +507,7 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 931,Squawkabilly,Collection only,,Squawkabilly #931,
 932,Nacli,Collection only,,Nacli #932 · Naclstack #933 · Garganacl #934,
 935,Charcadet,Collection only,,Charcadet #935 · Armarouge #936 · Ceruledge #937,
-938,Tadbulb,UL,UL: Bellibolt #57,Tadbulb #938 · Bellibolt #939,1
+938,Tadbulb,UL,UL: Bellibolt #72,Tadbulb #938 · Bellibolt #939,1
 940,Wattrel,Collection only,,Wattrel #940 · Kilowattrel #941,
 942,Maschiff,Collection only,,Maschiff #942 · Mabosstiff #943,
 944,Shroodle,Collection only,,Shroodle #944 · Grafaiai #945,
@@ -514,17 +515,17 @@ Dex,Spawn,League / Purpose,Best form & rank,Folded forms,Total
 948,Toedscool,Collection only,,Toedscool #948 · Toedscruel #949,
 950,Klawf,Collection only,,Klawf #950,
 955,Flittle,Collection only,,Flittle #955 · Espathra #956,
-957,Tinkatink,GL PvE UL,"GL: Tinkaton #6 | UL: Tinkaton #1 | PvE: Tinkaton — Steel #14, #8, #6",Tinkatink #957 · Tinkatuff #958 · Tinkaton #959,3
+957,Tinkatink,GL PvE UL,"GL: Tinkaton #20 | UL: Tinkaton #1 | PvE: Tinkaton — Steel #14, #8, #6",Tinkatink #957 · Tinkatuff #958 · Tinkaton #959,3
 960,Wiglett,Collection only,,Wiglett #960 · Wugtrio #961,
-962,Bombirdier,UL,UL: Bombirdier #74,Bombirdier #962,1
+962,Bombirdier,UL,UL: Bombirdier #85,Bombirdier #962,1
 965,Varoom,PvE,"PvE: Revavroom — Poison #11, #8, #5",Varoom #965 · Revavroom #966,1
-968,Orthworm,UL,UL: Orthworm #88,Orthworm #968,1
+968,Orthworm,Collection only,,Orthworm #968,
 969,Glimmet,PvE,"PvE: Glimmora — Rock #11, #9, #4",Glimmet #969 · Glimmora #970,1
 971,Greavard,Collection only,,Greavard #971 · Houndstone #972,
-973,Flamigo,Collection only,,Flamigo #973,
+973,Flamigo,GL,GL: Flamigo #98,Flamigo #973,1
 974,Cetoddle,Collection only,,Cetoddle #974 · Cetitan #975,
-977,Dondozo,GL UL,GL: Dondozo #46 | UL: Dondozo #27,Dondozo #977,2
+977,Dondozo,GL UL,GL: Dondozo #52 | UL: Dondozo #38,Dondozo #977,2
 978,Tatsugiri,Collection only,,Tatsugiri (Curly) #978,
 996,Frigibax,PvE,"PvE: Baxcalibur — Ice #11, #4, #3 | PvE: Baxcalibur — Dragon #15, #7, #5",Frigibax #996 · Arctibax #997 · Baxcalibur #998,2
-999,Gimmighoul,ML PvE,"ML: Gholdengo #47 | PvE: Gholdengo — Ghost #14, #6, #5",Gimmighoul #999 · Gholdengo #1000,2
+999,Gimmighoul,ML PvE,"ML: Gholdengo #49 | PvE: Gholdengo — Ghost #14, #6, #5",Gimmighoul #999 · Gholdengo #1000,2
 1012,Poltchageist,Collection only,,Poltchageist #1012 · Sinistcha #1013,
