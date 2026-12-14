@@ -2,6 +2,16 @@
 
 What each `refresh.py` run changed in the pvpoke sources, newest first.
 
+## 2026-12-14
+
+### Gamemaster (moves / species)
+- New species/forms: swalotm
+
+### Great League (CP 1500)
+- Top 10: melmetal, mimikyu, clefable, cramorant, ninetales_shadow, altaria, florges, corsola_galarian, quagsire, quagsire_shadow  ->  melmetal, mimikyu, cramorant, quagsire_shadow, quagsire, ninetales_shadow, clefable, altaria, lopunny, florges
+- Top 30 in: fearow, ninetales; out: dunsparce, umbreon
+- Biggest top-50 movers: lopunny #28->#9, dunsparce #15->#34, stunfisk_galarian #13->#30, empoleon_shadow #44->#35, empoleon #42->#33, umbreon #30->#38, guzzlord #29->#21, deoxys_defense #37->#45
+
 ## 2026-12-07
 
 ### Gamemaster (moves / species)
